@@ -1,0 +1,1282 @@
+{
+ "meta": {
+  "title": "Signature Chemistry Database",
+  "records": 4297,
+  "databases": 17192,
+  "logical_databases_per_record": 4,
+  "note": "Logical databases: normal public+Signature pair and 2.0 public+Signature pair per record, plus aggregate. Educational only. Hazardous procedures NOT BUILT.",
+  "sources": [
+   {
+    "name": "OpenStax Chemistry 2e \u2014 Classifying Chemical Reactions",
+    "url": "https://openstax.org/books/chemistry/pages/4-2-classifying-chemical-reactions"
+   },
+   {
+    "name": "NIST Chemistry WebBook (reaction thermochemistry)",
+    "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108930&Units=CAL&Mask=788"
+   },
+   {
+    "name": "PubChem Elements / Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/docs/elements"
+   },
+   {
+    "name": "PubChem Periodic Table paper (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276875/"
+   }
+  ],
+  "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "author": "Anonymous of Peace",
+  "free": true,
+  "base": "https://justinahiggins614-cmyk.github.io/signature-chemistry/"
+ },
+ "archive": "molecules",
+ "records": [
+  {
+   "id": "JAH-CHEM-004172",
+   "category": "Molecules Archive",
+   "name": "Molecule: Water",
+   "equation": "Formula: H2O",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004173",
+   "category": "Molecules Archive",
+   "name": "Molecule: Carbon dioxide",
+   "equation": "Formula: CO2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004174",
+   "category": "Molecules Archive",
+   "name": "Molecule: Carbon monoxide",
+   "equation": "Formula: CO",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004175",
+   "category": "Molecules Archive",
+   "name": "Molecule: Methane",
+   "equation": "Formula: CH4",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004176",
+   "category": "Molecules Archive",
+   "name": "Molecule: Ethane",
+   "equation": "Formula: C2H6",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004177",
+   "category": "Molecules Archive",
+   "name": "Molecule: Propane",
+   "equation": "Formula: C3H8",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004178",
+   "category": "Molecules Archive",
+   "name": "Molecule: Butane",
+   "equation": "Formula: C4H10",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004179",
+   "category": "Molecules Archive",
+   "name": "Molecule: Ethene",
+   "equation": "Formula: C2H4",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004180",
+   "category": "Molecules Archive",
+   "name": "Molecule: Ethyne",
+   "equation": "Formula: C2H2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004181",
+   "category": "Molecules Archive",
+   "name": "Molecule: Benzene",
+   "equation": "Formula: C6H6",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004182",
+   "category": "Molecules Archive",
+   "name": "Molecule: Methanol",
+   "equation": "Formula: CH3OH",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004183",
+   "category": "Molecules Archive",
+   "name": "Molecule: Ethanol",
+   "equation": "Formula: C2H5OH",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004184",
+   "category": "Molecules Archive",
+   "name": "Molecule: Acetic acid",
+   "equation": "Formula: CH3COOH",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004185",
+   "category": "Molecules Archive",
+   "name": "Molecule: Glucose",
+   "equation": "Formula: C6H12O6",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004186",
+   "category": "Molecules Archive",
+   "name": "Molecule: Fructose",
+   "equation": "Formula: C6H12O6",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004187",
+   "category": "Molecules Archive",
+   "name": "Molecule: Sucrose",
+   "equation": "Formula: C12H22O11",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004188",
+   "category": "Molecules Archive",
+   "name": "Molecule: Ammonia",
+   "equation": "Formula: NH3",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004189",
+   "category": "Molecules Archive",
+   "name": "Molecule: Hydrogen peroxide",
+   "equation": "Formula: H2O2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004190",
+   "category": "Molecules Archive",
+   "name": "Molecule: Ozone",
+   "equation": "Formula: O3",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004191",
+   "category": "Molecules Archive",
+   "name": "Molecule: Nitrogen",
+   "equation": "Formula: N2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004192",
+   "category": "Molecules Archive",
+   "name": "Molecule: Oxygen",
+   "equation": "Formula: O2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004193",
+   "category": "Molecules Archive",
+   "name": "Molecule: Hydrogen",
+   "equation": "Formula: H2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004194",
+   "category": "Molecules Archive",
+   "name": "Molecule: Chlorine",
+   "equation": "Formula: Cl2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004195",
+   "category": "Molecules Archive",
+   "name": "Molecule: Hydrogen chloride",
+   "equation": "Formula: HCl",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004196",
+   "category": "Molecules Archive",
+   "name": "Molecule: Sulfur dioxide",
+   "equation": "Formula: SO2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004197",
+   "category": "Molecules Archive",
+   "name": "Molecule: Nitrogen dioxide",
+   "equation": "Formula: NO2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004198",
+   "category": "Molecules Archive",
+   "name": "Molecule: Nitrous oxide",
+   "equation": "Formula: N2O",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004199",
+   "category": "Molecules Archive",
+   "name": "Molecule: Urea",
+   "equation": "Formula: CO(NH2)2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004200",
+   "category": "Molecules Archive",
+   "name": "Molecule: Glycerol",
+   "equation": "Formula: C3H8O3",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004201",
+   "category": "Molecules Archive",
+   "name": "Molecule: Acetone",
+   "equation": "Formula: C3H6O",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004202",
+   "category": "Molecules Archive",
+   "name": "Molecule: Formaldehyde",
+   "equation": "Formula: CH2O",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004203",
+   "category": "Molecules Archive",
+   "name": "Molecule: Citric acid",
+   "equation": "Formula: C6H8O7",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004204",
+   "category": "Molecules Archive",
+   "name": "Molecule: Ascorbic acid (vitamin C)",
+   "equation": "Formula: C6H8O6",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004205",
+   "category": "Molecules Archive",
+   "name": "Molecule: Caffeine",
+   "equation": "Formula: C8H10N4O2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004206",
+   "category": "Molecules Archive",
+   "name": "Molecule: Aspirin (acetylsalicylic acid)",
+   "equation": "Formula: C9H8O4",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004207",
+   "category": "Molecules Archive",
+   "name": "Molecule: Paracetamol",
+   "equation": "Formula: C8H9NO2",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004208",
+   "category": "Molecules Archive",
+   "name": "Molecule: DNA nucleotide (concept)",
+   "equation": "Formula: phosphate + sugar + base",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004209",
+   "category": "Molecules Archive",
+   "name": "Molecule: ATP",
+   "equation": "Formula: C10H16N5O13P3",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004210",
+   "category": "Molecules Archive",
+   "name": "Molecule: Cholesterol",
+   "equation": "Formula: C27H46O",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004211",
+   "category": "Molecules Archive",
+   "name": "Molecule: Cellulose (polymer concept)",
+   "equation": "Formula: (C6H10O5)n",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004212",
+   "category": "Molecules Archive",
+   "name": "Molecule: Polyethylene (polymer concept)",
+   "equation": "Formula: (C2H4)n",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004213",
+   "category": "Molecules Archive",
+   "name": "Molecule: PVC (polymer concept)",
+   "equation": "Formula: (C2H3Cl)n",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004214",
+   "category": "Molecules Archive",
+   "name": "Molecule: Silicone (polymer concept)",
+   "equation": "Formula: siloxane chain concept",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004215",
+   "category": "Molecules Archive",
+   "name": "Molecule: Graphene (material concept)",
+   "equation": "Formula: carbon sheet",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004216",
+   "category": "Molecules Archive",
+   "name": "Molecule: Diamond (carbon allotrope)",
+   "equation": "Formula: C network",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004217",
+   "category": "Molecules Archive",
+   "name": "Molecule: Graphite (carbon allotrope)",
+   "equation": "Formula: C layers",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004218",
+   "category": "Molecules Archive",
+   "name": "Molecule: Fullerene C60",
+   "equation": "Formula: C60",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004219",
+   "category": "Molecules Archive",
+   "name": "Molecule: Carbon nanotube (concept)",
+   "equation": "Formula: rolled graphene concept",
+   "description": "Molecules archive record: structure/bonding/properties concept, sources PubChem/NIST. Hazard varies \u2014 check SDS. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  }
+ ]
+}

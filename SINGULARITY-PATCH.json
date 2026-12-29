@@ -1,0 +1,25 @@
+{
+ "capability": "signature-chemistry",
+ "title": "Signature Chemistry Database + Simulator",
+ "url": "https://justinahiggins614-cmyk.github.io/signature-chemistry/",
+ "records": 4297,
+ "databases": 17192,
+ "routes": [
+  "chemistry",
+  "chemical reactions",
+  "periodic table",
+  "titration simulator",
+  "pH simulator",
+  "stoichiometry"
+ ],
+ "master": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "forms": [
+  "normal",
+  "2.0",
+  "phone",
+  "accessible",
+  "database",
+  "generator"
+ ],
+ "safety": "Educational only; hazardous procedures NOT BUILT"
+}

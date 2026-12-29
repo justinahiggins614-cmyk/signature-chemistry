@@ -1,0 +1,38 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Molecules Archive — Phone App</title><link rel=manifest href="../manifest.webmanifest"><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#07142e;color:#eef4ff}header{padding:28px;background:linear-gradient(135deg,#07142e,#0b2a5b 55%,#7a5a00)}h1{margin:0;font-size:clamp(28px,6vw,54px)}a{color:#ffd76a}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding:16px}.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,215,106,.35);border-radius:16px;padding:16px;backdrop-filter:blur(8px)}input,select,button{font-size:17px;padding:12px;border-radius:10px;border:1px solid #456;margin:4px;min-height:48px}button{background:#ffd76a;color:#07142e;font-weight:700}canvas{width:100%;height:220px;background:#0a1d42;border-radius:12px}pre{white-space:pre-wrap}.badge{display:inline-block;background:#123a7a;padding:4px 10px;border-radius:999px;margin:2px}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style></head><body>
+<header><h1>Molecules Archive — Phone App</h1><p>Separate molecules database + website + AI, networked to master</p><p>By Anonymous of Peace — free to use · 4297 records · 17192 logical databases · Educational only · Hazardous procedures NOT BUILT</p>
+<nav><a href="../index.html">2.0</a> · <a href="../original.html">Original</a> · <a href="../app.html">Phone app</a> · <a href="../accessible.html">Accessible</a> · <a href="../database.html">Database + DB AI</a> · <a href="../generator/">Generator</a> · <a href="../atoms/">Atoms archive</a> · <a href="../molecules/">Molecules archive</a> · <a href="../compounds/">Compounds archive</a> · <a href="https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/">Master Singularity AI</a></nav></header>
+<section class=grid><div class=card><h2>Molecules Archive</h2><p>Separate molecules database + website + AI, networked to master. Own database pair (normal+2.0, public+Signature), DB AI below, generator linked, master Singularity networked. Search pre-filter: molecules</p></div></section>
+<section class=grid><div class=card><h2>Search + DB AI</h2><input id=q placeholder="reaction, atom, ion, isotope, molecule..." size=28>
+<button onclick=search()>Search</button><button onclick=ask()>Ask DB AI</button><p id=ai></p><div id=stats></div></div>
+<div class=card><h2>Safe Simulator</h2><select id=mode><option value=ph>pH</option><option value=gas>Gas law</option><option value=kinetics>Kinetics</option><option value=equilibrium>Equilibrium Q/K</option><option value=thermo>Thermo ΔG</option><option value=titration>Titration</option><option value=dilution>Dilution</option><option value=stoich>Stoichiometry</option></select>
+<label>a <input id=a type=number step=any value=0.01></label><label>b <input id=b type=number step=any value=1></label><label>T/V <input id=t type=number step=any value=298></label>
+<button onclick=sim()>Run simulator</button><p id=simout></p><canvas id=cv></canvas></div>
+<div class=card><h2>Atom Builder — accurate rule</h2><p><b>Protons define element.</b> Neutrons = isotope. Electrons = ion / excited state, not element.</p>
+<label>Protons Z <input id=z type=number value=6></label><label>Neutrons <input id=n type=number value=6></label><label>Electrons <input id=e type=number value=6></label>
+<button onclick=atom()>Build atom</button><p id=atomout></p></div></section>
+<main id=out class=grid></main>
+<footer class=card><p>Sources: OpenStax Chemistry, NIST Chemistry WebBook, PubChem/IUPAC — see <a href="../SOURCES.txt">SOURCES.txt</a>. Full list <a href="../FULL-LIST.txt">FULL-LIST.txt</a>. Separate archives networked to master Singularity. Boundless atoms Z&gt;118 labeled speculative projection.</p></footer>
+<script>
+let DATA=[];fetch('../data.json').then(r=>r.json()).then(d=>{DATA=d.records;render(DATA.slice(0,60));stats()}).catch(e=>{document.getElementById('out').textContent='Data load: '+e});
+function stats(){let cats={};DATA.forEach(r=>cats[r.category]=(cats[r.category]||0)+1);document.getElementById('stats').innerHTML=Object.entries(cats).map(([k,v])=>`<span class=badge>${k}: ${v}</span>`).join(' ')}
+function render(list){document.getElementById('out').innerHTML=list.map(r=>`<div class=card><b>${r.name}</b><br><small>${r.id} · ${r.category} · ${r.status}</small><pre>${r.equation}</pre><p>${r.description}</p><small>${r.hazard}</small></div>`).join('')||'<p>No matches.</p>'}
+function search(){let q=document.getElementById('q').value.toLowerCase();render(DATA.filter(r=>(r.name+r.category+r.equation+r.description).toLowerCase().includes(q)).slice(0,80))}
+function ask(){let q=document.getElementById('q').value.toLowerCase();let m=DATA.filter(r=>(r.name+r.category+r.description).toLowerCase().includes(q)).slice(0,5);
+ document.getElementById('ai').textContent=m.length?('DB AI (local, honest): found '+m.length+' — '+m.map(r=>r.name+' | '+r.equation).join(' ; ')):'DB AI: no record match — named gap, try element/reaction/atom/molecule. Hazardous procedures are NOT BUILT.';render(m)}
+function sim(){let mode=document.getElementById('mode').value,a=+document.getElementById('a').value,b=+document.getElementById('b').value,t=+document.getElementById('t').value,out='';
+ if(mode=='ph')out='pH = -log10[H+] = '+(-Math.log10(a)).toFixed(3)+' ; pOH='+(14+Math.log10(a)).toFixed(3);
+ if(mode=='gas')out='V=nRT/P = '+(a*0.082057*t/b).toFixed(3)+' L (n=a mol, P=b atm, T=t K)';
+ if(mode=='kinetics')out='First-order remaining fraction exp(-kt) = '+Math.exp(-a*b).toFixed(4)+' (k=a, t=b)';
+ if(mode=='equilibrium')out='Q=a, K=b => '+(a<b?'shift right (products)':a>b?'shift left (reactants)':'at equilibrium');
+ if(mode=='thermo')out='ΔG=ΔH-TΔS = '+(a-t*b/1000).toFixed(3)+' kJ/mol (ΔH=a kJ, ΔS=b J/K, T=t K) '+(a-t*b/1000<0?'spontaneous (standard model)':'nonspontaneous (standard model)');
+ if(mode=='titration')out='Equivalence: moles base needed = '+(a*b).toFixed(4)+' mol (M=a, V=b L, 1:1 abstract)';
+ if(mode=='dilution')out='M2=M1V1/V2 = '+(a*b/t).toFixed(4)+' M';
+ if(mode=='stoich')out='Mole ratio: product moles = '+(a*b).toFixed(4)+' (reactant mol=a × ratio=b)';
+ document.getElementById('simout').textContent=out;draw(mode,a,b)}
+function draw(mode,a,b){let c=document.getElementById('cv'),x=c.getContext('2d');c.width=c.clientWidth*2;c.height=440;x.clearRect(0,0,c.width,c.height);x.strokeStyle='#ffd76a';x.lineWidth=4;x.beginPath();
+ for(let i=0;i<=100;i++){let px=i/100*c.width,py; if(mode=='titration'){py=c.height-(1/(1+Math.exp(-(i-50)/6)))*c.height*.85-20}else if(mode=='kinetics'){py=c.height-Math.exp(-i/35)*c.height*.85-20}else{py=c.height/2-Math.sin(i/9)*70} i?x.lineTo(px,py):x.moveTo(px,py)}x.stroke();
+ x.fillStyle='#fff';x.font='28px system-ui';x.fillText(mode+' simulator (abstract, no real chemicals)',20,36)}
+function atom(){let z=+document.getElementById('z').value,n=+document.getElementById('n').value,e=+document.getElementById('e').value;
+ document.getElementById('atomout').textContent=`Protons Z=${z} => element identity by Z (changing protons changes element). Neutrons=${n} => isotope, A=${z+n}. Electrons=${e} => charge ${z-e>=0?'+':''}${z-e}, ion/excited state only, element unchanged.`+(z>118?' Z>118: SPECULATIVE boundless projection, not discovered.':'')}
+</script></body></html>

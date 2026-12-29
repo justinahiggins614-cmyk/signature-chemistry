@@ -1,0 +1,7 @@
+SIGNATURE CHEMISTRY DATABASE
+By Anonymous of Peace — free to use
+4297 records, 17192 logical databases (normal public+Signature and 2.0 public+Signature per record).
+Educational chemistry only. Hazardous reactions: name/class/hazard/safety only, procedure NOT BUILT.
+Simulator: stoichiometry, limiting reagent, pH, titration curve, kinetics, equilibrium, thermo, gas laws, periodic table, atom builder (protons=element, neutrons=isotope, electrons=ion/excited). Boundless atoms Z>118 speculative projection.
+Master Singularity: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
+Full list: https://justinahiggins614-cmyk.github.io/signature-chemistry/FULL-LIST.txt

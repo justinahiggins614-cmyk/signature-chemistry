@@ -1,0 +1,11 @@
+SOURCES (public, cited)
+- OpenStax Chemistry 2e — Classifying Chemical Reactions
+  https://openstax.org/books/chemistry/pages/4-2-classifying-chemical-reactions
+- NIST Chemistry WebBook (reaction thermochemistry)
+  https://webbook.nist.gov/cgi/cbook.cgi?ID=C108930&Units=CAL&Mask=788
+- PubChem Elements / Periodic Table
+  https://pubchem.ncbi.nlm.nih.gov/docs/elements
+- PubChem Periodic Table paper (PMC)
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC8276875/
+
+Safety boundary: no instructions facilitating toxins, explosives, chemical weapons, illicit drugs, or dangerous procedures.

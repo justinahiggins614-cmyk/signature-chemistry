@@ -1,0 +1,2063 @@
+{
+ "meta": {
+  "title": "Signature Chemistry Database",
+  "records": 4297,
+  "databases": 17192,
+  "logical_databases_per_record": 4,
+  "note": "Logical databases: normal public+Signature pair and 2.0 public+Signature pair per record, plus aggregate. Educational only. Hazardous procedures NOT BUILT.",
+  "sources": [
+   {
+    "name": "OpenStax Chemistry 2e \u2014 Classifying Chemical Reactions",
+    "url": "https://openstax.org/books/chemistry/pages/4-2-classifying-chemical-reactions"
+   },
+   {
+    "name": "NIST Chemistry WebBook (reaction thermochemistry)",
+    "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108930&Units=CAL&Mask=788"
+   },
+   {
+    "name": "PubChem Elements / Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/docs/elements"
+   },
+   {
+    "name": "PubChem Periodic Table paper (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276875/"
+   }
+  ],
+  "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "author": "Anonymous of Peace",
+  "free": true,
+  "base": "https://justinahiggins614-cmyk.github.io/signature-chemistry/"
+ },
+ "archive": "compounds",
+ "version": "2.0",
+ "records": [
+  {
+   "id": "JAH-CHEM-004220",
+   "category": "Compounds Archive",
+   "name": "Compound: Sodium chloride",
+   "equation": "Formula: NaCl | class: salt",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004221",
+   "category": "Compounds Archive",
+   "name": "Compound: Potassium chloride",
+   "equation": "Formula: KCl | class: salt",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004222",
+   "category": "Compounds Archive",
+   "name": "Compound: Calcium carbonate",
+   "equation": "Formula: CaCO3 | class: carbonate",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004223",
+   "category": "Compounds Archive",
+   "name": "Compound: Sodium bicarbonate",
+   "equation": "Formula: NaHCO3 | class: bicarbonate",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004224",
+   "category": "Compounds Archive",
+   "name": "Compound: Sodium carbonate",
+   "equation": "Formula: Na2CO3 | class: carbonate",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004225",
+   "category": "Compounds Archive",
+   "name": "Compound: Calcium oxide",
+   "equation": "Formula: CaO | class: oxide",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004226",
+   "category": "Compounds Archive",
+   "name": "Compound: Calcium hydroxide",
+   "equation": "Formula: Ca(OH)2 | class: hydroxide",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004227",
+   "category": "Compounds Archive",
+   "name": "Compound: Sodium hydroxide",
+   "equation": "Formula: NaOH | class: hydroxide, corrosive",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004228",
+   "category": "Compounds Archive",
+   "name": "Compound: Potassium hydroxide",
+   "equation": "Formula: KOH | class: hydroxide, corrosive",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004229",
+   "category": "Compounds Archive",
+   "name": "Compound: Hydrochloric acid",
+   "equation": "Formula: HCl(aq) | class: acid, corrosive",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004230",
+   "category": "Compounds Archive",
+   "name": "Compound: Sulfuric acid",
+   "equation": "Formula: H2SO4 | class: acid, corrosive",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004231",
+   "category": "Compounds Archive",
+   "name": "Compound: Nitric acid",
+   "equation": "Formula: HNO3 | class: acid, corrosive/oxidizer",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004232",
+   "category": "Compounds Archive",
+   "name": "Compound: Phosphoric acid",
+   "equation": "Formula: H3PO4 | class: acid",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004233",
+   "category": "Compounds Archive",
+   "name": "Compound: Iron(III) oxide",
+   "equation": "Formula: Fe2O3 | class: oxide",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004234",
+   "category": "Compounds Archive",
+   "name": "Compound: Copper(II) sulfate",
+   "equation": "Formula: CuSO4 | class: sulfate",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004235",
+   "category": "Compounds Archive",
+   "name": "Compound: Zinc oxide",
+   "equation": "Formula: ZnO | class: oxide",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004236",
+   "category": "Compounds Archive",
+   "name": "Compound: Titanium dioxide",
+   "equation": "Formula: TiO2 | class: oxide pigment",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004237",
+   "category": "Compounds Archive",
+   "name": "Compound: Silicon dioxide",
+   "equation": "Formula: SiO2 | class: oxide / quartz",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004238",
+   "category": "Compounds Archive",
+   "name": "Compound: Aluminium oxide",
+   "equation": "Formula: Al2O3 | class: oxide",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004239",
+   "category": "Compounds Archive",
+   "name": "Compound: Magnesium sulfate",
+   "equation": "Formula: MgSO4 | class: sulfate",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004240",
+   "category": "Compounds Archive",
+   "name": "Compound: Ammonium nitrate",
+   "equation": "Formula: NH4NO3 | class: nitrate, oxidizer hazard",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004241",
+   "category": "Compounds Archive",
+   "name": "Compound: Potassium nitrate",
+   "equation": "Formula: KNO3 | class: nitrate, oxidizer",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004242",
+   "category": "Compounds Archive",
+   "name": "Compound: Sodium sulfate",
+   "equation": "Formula: Na2SO4 | class: sulfate",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004243",
+   "category": "Compounds Archive",
+   "name": "Compound: Barium sulfate",
+   "equation": "Formula: BaSO4 | class: sulfate, insoluble",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004244",
+   "category": "Compounds Archive",
+   "name": "Compound: Silver nitrate",
+   "equation": "Formula: AgNO3 | class: nitrate, oxidizer",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004245",
+   "category": "Compounds Archive",
+   "name": "Compound: Lead(II) nitrate",
+   "equation": "Formula: Pb(NO3)2 | class: lead compound, toxic hazard",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004246",
+   "category": "Compounds Archive",
+   "name": "Compound: Mercury(II) oxide",
+   "equation": "Formula: HgO | class: mercury compound, toxic hazard",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004247",
+   "category": "Compounds Archive",
+   "name": "Compound: Arsenic trioxide",
+   "equation": "Formula: As2O3 | class: toxic hazard \u2014 record only",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "NOT BUILT",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004248",
+   "category": "Compounds Archive",
+   "name": "Compound: Sodium cyanide",
+   "equation": "Formula: NaCN | class: toxic hazard \u2014 record only, no procedure",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "NOT BUILT",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004249",
+   "category": "Compounds Archive",
+   "name": "Compound: Chloroform",
+   "equation": "Formula: CHCl3 | class: solvent hazard",
+   "description": "Compounds archive record: class/properties/hazard concept, sources PubChem/NIST. No synthesis procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004250",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: silver chloride",
+   "equation": "Ag+ + Cl- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004251",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: silver sulfate",
+   "equation": "Ag+ + SO4^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004252",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: silver carbonate",
+   "equation": "Ag+ + CO3^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004253",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: silver hydroxide",
+   "equation": "Ag+ + OH- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004254",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: silver phosphate",
+   "equation": "Ag+ + PO4^3- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004255",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: silver sulfide",
+   "equation": "Ag+ + S2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004256",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: barium chloride",
+   "equation": "Ba2+ + Cl- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004257",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: barium sulfate",
+   "equation": "Ba2+ + SO4^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004258",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: barium carbonate",
+   "equation": "Ba2+ + CO3^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004259",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: barium hydroxide",
+   "equation": "Ba2+ + OH- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004260",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: barium phosphate",
+   "equation": "Ba2+ + PO4^3- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004261",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: barium sulfide",
+   "equation": "Ba2+ + S2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004262",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: calcium chloride",
+   "equation": "Ca2+ + Cl- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004263",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: calcium sulfate",
+   "equation": "Ca2+ + SO4^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004264",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: calcium carbonate",
+   "equation": "Ca2+ + CO3^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004265",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: calcium hydroxide",
+   "equation": "Ca2+ + OH- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004266",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: calcium phosphate",
+   "equation": "Ca2+ + PO4^3- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004267",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: calcium sulfide",
+   "equation": "Ca2+ + S2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004268",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: lead(II) chloride",
+   "equation": "Pb2+ + Cl- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004269",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: lead(II) sulfate",
+   "equation": "Pb2+ + SO4^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004270",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: lead(II) carbonate",
+   "equation": "Pb2+ + CO3^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004271",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: lead(II) hydroxide",
+   "equation": "Pb2+ + OH- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004272",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: lead(II) phosphate",
+   "equation": "Pb2+ + PO4^3- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004273",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: lead(II) sulfide",
+   "equation": "Pb2+ + S2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004274",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: iron(III) chloride",
+   "equation": "Fe3+ + Cl- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004275",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: iron(III) sulfate",
+   "equation": "Fe3+ + SO4^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004276",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: iron(III) carbonate",
+   "equation": "Fe3+ + CO3^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004277",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: iron(III) hydroxide",
+   "equation": "Fe3+ + OH- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004278",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: iron(III) phosphate",
+   "equation": "Fe3+ + PO4^3- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004279",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: iron(III) sulfide",
+   "equation": "Fe3+ + S2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004280",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: copper(II) chloride",
+   "equation": "Cu2+ + Cl- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004281",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: copper(II) sulfate",
+   "equation": "Cu2+ + SO4^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004282",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: copper(II) carbonate",
+   "equation": "Cu2+ + CO3^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004283",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: copper(II) hydroxide",
+   "equation": "Cu2+ + OH- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004284",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: copper(II) phosphate",
+   "equation": "Cu2+ + PO4^3- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004285",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: copper(II) sulfide",
+   "equation": "Cu2+ + S2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004286",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: zinc chloride",
+   "equation": "Zn2+ + Cl- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004287",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: zinc sulfate",
+   "equation": "Zn2+ + SO4^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004288",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: zinc carbonate",
+   "equation": "Zn2+ + CO3^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004289",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: zinc hydroxide",
+   "equation": "Zn2+ + OH- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004290",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: zinc phosphate",
+   "equation": "Zn2+ + PO4^3- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004291",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: zinc sulfide",
+   "equation": "Zn2+ + S2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004292",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: magnesium chloride",
+   "equation": "Mg2+ + Cl- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004293",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: magnesium sulfate",
+   "equation": "Mg2+ + SO4^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004294",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: magnesium carbonate",
+   "equation": "Mg2+ + CO3^2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004295",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: magnesium hydroxide",
+   "equation": "Mg2+ + OH- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004296",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: magnesium phosphate",
+   "equation": "Mg2+ + PO4^3- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004297",
+   "category": "Compounds Archive (combinatorial)",
+   "name": "Compound pairing: magnesium sulfide",
+   "equation": "Mg2+ + S2- ionic compound pairing (schematic formula balance in simulator)",
+   "description": "Ionic compound class record; schematic only, solubility/hazard check. No procedure.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "molecule",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  }
+ ]
+}

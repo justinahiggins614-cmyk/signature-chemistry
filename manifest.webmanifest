@@ -1,0 +1,9 @@
+{
+ "name": "Signature Chemistry",
+ "short_name": "Chemistry",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#07142e",
+ "theme_color": "#0b2a5b",
+ "icons": []
+}
