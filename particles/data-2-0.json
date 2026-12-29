@@ -1,0 +1,477 @@
+{
+ "meta": {
+  "title": "Signature Chemistry Database",
+  "records": 5152,
+  "databases": 20612,
+  "logical_databases_per_record": 4,
+  "note": "Logical databases: normal public+Signature pair and 2.0 public+Signature pair per record, plus aggregate. Educational only. Hazardous procedures NOT BUILT.",
+  "sources": [
+   {
+    "name": "OpenStax Chemistry 2e \u2014 Classifying Chemical Reactions",
+    "url": "https://openstax.org/books/chemistry/pages/4-2-classifying-chemical-reactions"
+   },
+   {
+    "name": "NIST Chemistry WebBook (reaction thermochemistry)",
+    "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108930&Units=CAL&Mask=788"
+   },
+   {
+    "name": "PubChem Elements / Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/docs/elements"
+   },
+   {
+    "name": "PubChem Periodic Table paper (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276875/"
+   }
+  ],
+  "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+  "author": "Anonymous of Peace",
+  "free": true,
+  "base": "https://justinahiggins614-cmyk.github.io/signature-chemistry/"
+ },
+ "archive": "particles",
+ "version": "2.0",
+ "records": [
+  {
+   "id": "JAH-CHEM-004983",
+   "category": "Particles Archive",
+   "name": "Particles: Electron",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004984",
+   "category": "Particles Archive",
+   "name": "Particles: Proton",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004985",
+   "category": "Particles Archive",
+   "name": "Particles: Neutron",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004986",
+   "category": "Particles Archive",
+   "name": "Particles: Photon",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004987",
+   "category": "Particles Archive",
+   "name": "Particles: Neutrino (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004988",
+   "category": "Particles Archive",
+   "name": "Particles: Quark up (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004989",
+   "category": "Particles Archive",
+   "name": "Particles: Quark down (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004990",
+   "category": "Particles Archive",
+   "name": "Particles: Gluon (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004991",
+   "category": "Particles Archive",
+   "name": "Particles: Muon (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004992",
+   "category": "Particles Archive",
+   "name": "Particles: Positron (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004993",
+   "category": "Particles Archive",
+   "name": "Particles: Alpha particle (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004994",
+   "category": "Particles Archive",
+   "name": "Particles: Beta particle (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004995",
+   "category": "Particles Archive",
+   "name": "Particles: Gamma ray (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004996",
+   "category": "Particles Archive",
+   "name": "Particles: Higgs boson (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004997",
+   "category": "Particles Archive",
+   "name": "Particles: Atom nucleus",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004998",
+   "category": "Particles Archive",
+   "name": "Particles: Ion",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  },
+  {
+   "id": "JAH-CHEM-004999",
+   "category": "Particles Archive",
+   "name": "Particles: Free radical (concept)",
+   "equation": "concept / record \u2014 see description and sources",
+   "description": "Particles Archive separate archive record: educational concept, simulator/relation links, own database+website+AI, networked to master Singularity.",
+   "hazard": "Standard lab safety: eye protection, ventilation, read SDS, supervised educational use only.",
+   "simulator": "abstract",
+   "status": "LIVE-EDUCATIONAL",
+   "forms": [
+    "normal",
+    "2.0",
+    "phone",
+    "accessible"
+   ],
+   "databases": [
+    "normal-public",
+    "normal-signature",
+    "2.0-public",
+    "2.0-signature"
+   ],
+   "generator": "independent linked generator",
+   "master_singularity": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+   "author": "Anonymous of Peace",
+   "free": true
+  }
+ ]
+}

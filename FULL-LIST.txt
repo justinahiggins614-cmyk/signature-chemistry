@@ -1,6 +1,6 @@
 SIGNATURE CHEMISTRY DATABASE — FULL LIST
 By Anonymous of Peace — free to use
-Records: 4297  Logical databases: 17192
+Records: 5152  Logical databases: 20612
 Educational only. Hazardous procedures NOT BUILT (name/class/hazard only).
 
 JAH-CHEM-000001 | Synthesis | Formation of water | 2H2 + O2 -> 2H2O | LIVE-EDUCATIONAL
@@ -4300,3 +4300,858 @@ JAH-CHEM-004294 | Compounds Archive (combinatorial) | Compound pairing: magnesiu
 JAH-CHEM-004295 | Compounds Archive (combinatorial) | Compound pairing: magnesium hydroxide | Mg2+ + OH- ionic compound pairing (schematic formula balance in simulator) | LIVE-EDUCATIONAL
 JAH-CHEM-004296 | Compounds Archive (combinatorial) | Compound pairing: magnesium phosphate | Mg2+ + PO4^3- ionic compound pairing (schematic formula balance in simulator) | LIVE-EDUCATIONAL
 JAH-CHEM-004297 | Compounds Archive (combinatorial) | Compound pairing: magnesium sulfide | Mg2+ + S2- ionic compound pairing (schematic formula balance in simulator) | LIVE-EDUCATIONAL
+JAH-CHEM-004298 | Forces Archive | Force: Gravity | F = G m1 m2 / r^2 | LIVE-EDUCATIONAL
+JAH-CHEM-004299 | Forces Archive | Force: Weight | W = mg | LIVE-EDUCATIONAL
+JAH-CHEM-004300 | Forces Archive | Force: Normal force | N (perpendicular contact) | LIVE-EDUCATIONAL
+JAH-CHEM-004301 | Forces Archive | Force: Friction | f <= mu N | LIVE-EDUCATIONAL
+JAH-CHEM-004302 | Forces Archive | Force: Tension | T along rope/string | LIVE-EDUCATIONAL
+JAH-CHEM-004303 | Forces Archive | Force: Spring Hooke | F = -kx | LIVE-EDUCATIONAL
+JAH-CHEM-004304 | Forces Archive | Force: Centripetal | Fc = mv^2/r | LIVE-EDUCATIONAL
+JAH-CHEM-004305 | Forces Archive | Force: Buoyancy | Fb = rho V g | LIVE-EDUCATIONAL
+JAH-CHEM-004306 | Forces Archive | Force: Drag | Fd = 1/2 rho v^2 Cd A | LIVE-EDUCATIONAL
+JAH-CHEM-004307 | Forces Archive | Force: Lift (concept) | pressure/velocity difference concept | LIVE-EDUCATIONAL
+JAH-CHEM-004308 | Forces Archive | Force: Pressure force | F = P A | LIVE-EDUCATIONAL
+JAH-CHEM-004309 | Forces Archive | Force: Electrostatic Coulomb | F = k q1 q2 / r^2 | LIVE-EDUCATIONAL
+JAH-CHEM-004310 | Forces Archive | Force: Magnetic Lorentz | F = q v B sin(theta) | LIVE-EDUCATIONAL
+JAH-CHEM-004311 | Forces Archive | Force: Electromagnetic force (fundamental) | charged particles / photons concept | LIVE-EDUCATIONAL
+JAH-CHEM-004312 | Forces Archive | Force: Strong nuclear force (fundamental) | binds quarks/nucleons concept, short range | LIVE-EDUCATIONAL
+JAH-CHEM-004313 | Forces Archive | Force: Weak nuclear force (fundamental) | beta decay concept | LIVE-EDUCATIONAL
+JAH-CHEM-004314 | Forces Archive | Force: Gravitational force (fundamental) | mass-energy curvature concept | LIVE-EDUCATIONAL
+JAH-CHEM-004315 | Forces Archive | Force: Applied force | F = ma | LIVE-EDUCATIONAL
+JAH-CHEM-004316 | Forces Archive | Force: Net force | Sigma F = ma | LIVE-EDUCATIONAL
+JAH-CHEM-004317 | Forces Archive | Force: Torque | tau = r F sin(theta) | LIVE-EDUCATIONAL
+JAH-CHEM-004318 | Forces Archive | Force: Impulse | J = F delta t = delta p | LIVE-EDUCATIONAL
+JAH-CHEM-004319 | Forces Archive | Force: Momentum | p = mv | LIVE-EDUCATIONAL
+JAH-CHEM-004320 | Forces Archive | Force: Surface tension (concept) | force per unit length concept | LIVE-EDUCATIONAL
+JAH-CHEM-004321 | Forces Archive | Force: Viscosity / shear (concept) | fluid resistance concept | LIVE-EDUCATIONAL
+JAH-CHEM-004322 | Forces Archive | Force: Van der Waals attraction (concept) | intermolecular attraction | LIVE-EDUCATIONAL
+JAH-CHEM-004323 | Forces Archive | Force: Hydrogen bond attraction (concept) | intermolecular attraction | LIVE-EDUCATIONAL
+JAH-CHEM-004324 | Forces Archive | Force: Ionic attraction (concept) | opposite charges attract | LIVE-EDUCATIONAL
+JAH-CHEM-004325 | Forces Archive | Force: Covalent bond force (concept) | shared electron attraction | LIVE-EDUCATIONAL
+JAH-CHEM-004326 | Energies Archive | Energy: Kinetic energy | KE = 1/2 mv^2 | LIVE-EDUCATIONAL
+JAH-CHEM-004327 | Energies Archive | Energy: Gravitational potential | PE = mgh | LIVE-EDUCATIONAL
+JAH-CHEM-004328 | Energies Archive | Energy: Elastic potential | PE = 1/2 kx^2 | LIVE-EDUCATIONAL
+JAH-CHEM-004329 | Energies Archive | Energy: Thermal energy | Q = mc delta T | LIVE-EDUCATIONAL
+JAH-CHEM-004330 | Energies Archive | Energy: Chemical energy (concept) | bond rearrangement energy | LIVE-EDUCATIONAL
+JAH-CHEM-004331 | Energies Archive | Energy: Electrical energy | E = V I t | LIVE-EDUCATIONAL
+JAH-CHEM-004332 | Energies Archive | Energy: Radiant / photon energy | E = hf = hc/lambda | LIVE-EDUCATIONAL
+JAH-CHEM-004333 | Energies Archive | Energy: Sound energy (concept) | pressure wave energy | LIVE-EDUCATIONAL
+JAH-CHEM-004334 | Energies Archive | Energy: Nuclear binding energy (concept) | E = delta m c^2 concept only | LIVE-EDUCATIONAL
+JAH-CHEM-004335 | Energies Archive | Energy: Rest energy | E = mc^2 | LIVE-EDUCATIONAL
+JAH-CHEM-004336 | Energies Archive | Energy: Work | W = F d cos(theta) | LIVE-EDUCATIONAL
+JAH-CHEM-004337 | Energies Archive | Energy: Power | P = W/t | LIVE-EDUCATIONAL
+JAH-CHEM-004338 | Energies Archive | Energy: Enthalpy | H = U + PV | LIVE-EDUCATIONAL
+JAH-CHEM-004339 | Energies Archive | Energy: Gibbs free energy | delta G = delta H - T delta S | LIVE-EDUCATIONAL
+JAH-CHEM-004340 | Energies Archive | Energy: Activation energy (concept) | energy barrier concept | LIVE-EDUCATIONAL
+JAH-CHEM-004341 | Energies Archive | Energy: Ionization energy (concept) | remove electron energy | LIVE-EDUCATIONAL
+JAH-CHEM-004342 | Energies Archive | Energy: Electron affinity (concept) | add electron energy | LIVE-EDUCATIONAL
+JAH-CHEM-004343 | Energies Archive | Energy: Lattice energy (concept) | ionic solid formation energy | LIVE-EDUCATIONAL
+JAH-CHEM-004344 | Energies Archive | Energy: Bond dissociation energy (concept) | break bond energy | LIVE-EDUCATIONAL
+JAH-CHEM-004345 | Energies Archive | Energy: Entropy (concept) | S, disorder/microstates | LIVE-EDUCATIONAL
+JAH-CHEM-004346 | Energies Archive | Energy: Internal energy | delta U = Q - W (sign convention stated) | LIVE-EDUCATIONAL
+JAH-CHEM-004347 | Energies Archive | Energy: Heat capacity | C = Q/delta T | LIVE-EDUCATIONAL
+JAH-CHEM-004348 | Energies Archive | Energy: Latent heat | Q = mL | LIVE-EDUCATIONAL
+JAH-CHEM-004349 | Energies Archive | Energy: Capacitor energy | E = 1/2 C V^2 | LIVE-EDUCATIONAL
+JAH-CHEM-004350 | Energies Archive | Energy: Inductor energy | E = 1/2 L I^2 | LIVE-EDUCATIONAL
+JAH-CHEM-004351 | Energies Archive | Energy: Wave energy (concept) | amplitude/frequency relation concept | LIVE-EDUCATIONAL
+JAH-CHEM-004352 | Energies Archive | Energy: Geothermal energy (concept) | Earth heat | LIVE-EDUCATIONAL
+JAH-CHEM-004353 | Energies Archive | Energy: Solar energy (concept) | radiant from Sun | LIVE-EDUCATIONAL
+JAH-CHEM-004354 | Energies Archive | Energy: Wind energy (concept) | moving air kinetic | LIVE-EDUCATIONAL
+JAH-CHEM-004355 | Energies Archive | Energy: Hydro energy (concept) | falling water potential/kinetic | LIVE-EDUCATIONAL
+JAH-CHEM-004356 | Relations-Between-All Archive | Relation: Atom contains Element | Atom --contains--> Element (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004357 | Relations-Between-All Archive | Relation: Atom is part of Ion | Atom --is part of--> Ion (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004358 | Relations-Between-All Archive | Relation: Atom transforms into Isotope | Atom --transforms into--> Isotope (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004359 | Relations-Between-All Archive | Relation: Atom causes Excited state | Atom --causes--> Excited state (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004360 | Relations-Between-All Archive | Relation: Atom depends on Molecule | Atom --depends on--> Molecule (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004361 | Relations-Between-All Archive | Relation: Atom interacts with Compound | Atom --interacts with--> Compound (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004362 | Relations-Between-All Archive | Relation: Atom attracts Reaction | Atom --attracts--> Reaction (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004363 | Relations-Between-All Archive | Relation: Atom repels Force | Atom --repels--> Force (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004364 | Relations-Between-All Archive | Relation: Atom balances Energy | Atom --balances--> Energy (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004365 | Relations-Between-All Archive | Relation: Atom opposes Electron | Atom --opposes--> Electron (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004366 | Relations-Between-All Archive | Relation: Atom scales with Proton | Atom --scales with--> Proton (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004367 | Relations-Between-All Archive | Relation: Atom inversely scales with Neutron | Atom --inversely scales with--> Neutron (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004368 | Relations-Between-All Archive | Relation: Atom transfers energy to Photon | Atom --transfers energy to--> Photon (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004369 | Relations-Between-All Archive | Relation: Atom transfers electrons to Bond | Atom --transfers electrons to--> Bond (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004370 | Relations-Between-All Archive | Relation: Atom transfers protons to Solution | Atom --transfers protons to--> Solution (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004371 | Relations-Between-All Archive | Relation: Atom is measured by Acid | Atom --is measured by--> Acid (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004372 | Relations-Between-All Archive | Relation: Atom is simulated by Base | Atom --is simulated by--> Base (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004373 | Relations-Between-All Archive | Relation: Atom is recorded in Salt | Atom --is recorded in--> Salt (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004374 | Relations-Between-All Archive | Relation: Atom is networked to Gas | Atom --is networked to--> Gas (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004375 | Relations-Between-All Archive | Relation: Element contains Ion | Element --contains--> Ion (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004376 | Relations-Between-All Archive | Relation: Element is part of Isotope | Element --is part of--> Isotope (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004377 | Relations-Between-All Archive | Relation: Element transforms into Excited state | Element --transforms into--> Excited state (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004378 | Relations-Between-All Archive | Relation: Element causes Molecule | Element --causes--> Molecule (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004379 | Relations-Between-All Archive | Relation: Element depends on Compound | Element --depends on--> Compound (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004380 | Relations-Between-All Archive | Relation: Element interacts with Reaction | Element --interacts with--> Reaction (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004381 | Relations-Between-All Archive | Relation: Element attracts Force | Element --attracts--> Force (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004382 | Relations-Between-All Archive | Relation: Element repels Energy | Element --repels--> Energy (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004383 | Relations-Between-All Archive | Relation: Element balances Electron | Element --balances--> Electron (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004384 | Relations-Between-All Archive | Relation: Element opposes Proton | Element --opposes--> Proton (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004385 | Relations-Between-All Archive | Relation: Element scales with Neutron | Element --scales with--> Neutron (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004386 | Relations-Between-All Archive | Relation: Element inversely scales with Photon | Element --inversely scales with--> Photon (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004387 | Relations-Between-All Archive | Relation: Element transfers energy to Bond | Element --transfers energy to--> Bond (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004388 | Relations-Between-All Archive | Relation: Element transfers electrons to Solution | Element --transfers electrons to--> Solution (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004389 | Relations-Between-All Archive | Relation: Element transfers protons to Acid | Element --transfers protons to--> Acid (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004390 | Relations-Between-All Archive | Relation: Element is measured by Base | Element --is measured by--> Base (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004391 | Relations-Between-All Archive | Relation: Element is simulated by Salt | Element --is simulated by--> Salt (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004392 | Relations-Between-All Archive | Relation: Element is recorded in Gas | Element --is recorded in--> Gas (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004393 | Relations-Between-All Archive | Relation: Element is networked to Liquid | Element --is networked to--> Liquid (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004394 | Relations-Between-All Archive | Relation: Ion contains Isotope | Ion --contains--> Isotope (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004395 | Relations-Between-All Archive | Relation: Ion is part of Excited state | Ion --is part of--> Excited state (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004396 | Relations-Between-All Archive | Relation: Ion transforms into Molecule | Ion --transforms into--> Molecule (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004397 | Relations-Between-All Archive | Relation: Ion causes Compound | Ion --causes--> Compound (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004398 | Relations-Between-All Archive | Relation: Ion depends on Reaction | Ion --depends on--> Reaction (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004399 | Relations-Between-All Archive | Relation: Ion interacts with Force | Ion --interacts with--> Force (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004400 | Relations-Between-All Archive | Relation: Ion attracts Energy | Ion --attracts--> Energy (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004401 | Relations-Between-All Archive | Relation: Ion repels Electron | Ion --repels--> Electron (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004402 | Relations-Between-All Archive | Relation: Ion balances Proton | Ion --balances--> Proton (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004403 | Relations-Between-All Archive | Relation: Ion opposes Neutron | Ion --opposes--> Neutron (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004404 | Relations-Between-All Archive | Relation: Ion scales with Photon | Ion --scales with--> Photon (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004405 | Relations-Between-All Archive | Relation: Ion inversely scales with Bond | Ion --inversely scales with--> Bond (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004406 | Relations-Between-All Archive | Relation: Ion transfers energy to Solution | Ion --transfers energy to--> Solution (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004407 | Relations-Between-All Archive | Relation: Ion transfers electrons to Acid | Ion --transfers electrons to--> Acid (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004408 | Relations-Between-All Archive | Relation: Ion transfers protons to Base | Ion --transfers protons to--> Base (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004409 | Relations-Between-All Archive | Relation: Ion is measured by Salt | Ion --is measured by--> Salt (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004410 | Relations-Between-All Archive | Relation: Ion is simulated by Gas | Ion --is simulated by--> Gas (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004411 | Relations-Between-All Archive | Relation: Ion is recorded in Liquid | Ion --is recorded in--> Liquid (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004412 | Relations-Between-All Archive | Relation: Ion is networked to Solid | Ion --is networked to--> Solid (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004413 | Relations-Between-All Archive | Relation: Isotope contains Excited state | Isotope --contains--> Excited state (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004414 | Relations-Between-All Archive | Relation: Isotope is part of Molecule | Isotope --is part of--> Molecule (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004415 | Relations-Between-All Archive | Relation: Isotope transforms into Compound | Isotope --transforms into--> Compound (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004416 | Relations-Between-All Archive | Relation: Isotope causes Reaction | Isotope --causes--> Reaction (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004417 | Relations-Between-All Archive | Relation: Isotope depends on Force | Isotope --depends on--> Force (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004418 | Relations-Between-All Archive | Relation: Isotope interacts with Energy | Isotope --interacts with--> Energy (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004419 | Relations-Between-All Archive | Relation: Isotope attracts Electron | Isotope --attracts--> Electron (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004420 | Relations-Between-All Archive | Relation: Isotope repels Proton | Isotope --repels--> Proton (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004421 | Relations-Between-All Archive | Relation: Isotope balances Neutron | Isotope --balances--> Neutron (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004422 | Relations-Between-All Archive | Relation: Isotope opposes Photon | Isotope --opposes--> Photon (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004423 | Relations-Between-All Archive | Relation: Isotope scales with Bond | Isotope --scales with--> Bond (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004424 | Relations-Between-All Archive | Relation: Isotope inversely scales with Solution | Isotope --inversely scales with--> Solution (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004425 | Relations-Between-All Archive | Relation: Isotope transfers energy to Acid | Isotope --transfers energy to--> Acid (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004426 | Relations-Between-All Archive | Relation: Isotope transfers electrons to Base | Isotope --transfers electrons to--> Base (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004427 | Relations-Between-All Archive | Relation: Isotope transfers protons to Salt | Isotope --transfers protons to--> Salt (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004428 | Relations-Between-All Archive | Relation: Isotope is measured by Gas | Isotope --is measured by--> Gas (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004429 | Relations-Between-All Archive | Relation: Isotope is simulated by Liquid | Isotope --is simulated by--> Liquid (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004430 | Relations-Between-All Archive | Relation: Isotope is recorded in Solid | Isotope --is recorded in--> Solid (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004431 | Relations-Between-All Archive | Relation: Isotope is networked to Plasma | Isotope --is networked to--> Plasma (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004432 | Relations-Between-All Archive | Relation: Excited state contains Molecule | Excited state --contains--> Molecule (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004433 | Relations-Between-All Archive | Relation: Excited state is part of Compound | Excited state --is part of--> Compound (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004434 | Relations-Between-All Archive | Relation: Excited state transforms into Reaction | Excited state --transforms into--> Reaction (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004435 | Relations-Between-All Archive | Relation: Excited state causes Force | Excited state --causes--> Force (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004436 | Relations-Between-All Archive | Relation: Excited state depends on Energy | Excited state --depends on--> Energy (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004437 | Relations-Between-All Archive | Relation: Excited state interacts with Electron | Excited state --interacts with--> Electron (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004438 | Relations-Between-All Archive | Relation: Excited state attracts Proton | Excited state --attracts--> Proton (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004439 | Relations-Between-All Archive | Relation: Excited state repels Neutron | Excited state --repels--> Neutron (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004440 | Relations-Between-All Archive | Relation: Excited state balances Photon | Excited state --balances--> Photon (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004441 | Relations-Between-All Archive | Relation: Excited state opposes Bond | Excited state --opposes--> Bond (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004442 | Relations-Between-All Archive | Relation: Excited state scales with Solution | Excited state --scales with--> Solution (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004443 | Relations-Between-All Archive | Relation: Excited state inversely scales with Acid | Excited state --inversely scales with--> Acid (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004444 | Relations-Between-All Archive | Relation: Excited state transfers energy to Base | Excited state --transfers energy to--> Base (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004445 | Relations-Between-All Archive | Relation: Excited state transfers electrons to Salt | Excited state --transfers electrons to--> Salt (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004446 | Relations-Between-All Archive | Relation: Excited state transfers protons to Gas | Excited state --transfers protons to--> Gas (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004447 | Relations-Between-All Archive | Relation: Excited state is measured by Liquid | Excited state --is measured by--> Liquid (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004448 | Relations-Between-All Archive | Relation: Excited state is simulated by Solid | Excited state --is simulated by--> Solid (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004449 | Relations-Between-All Archive | Relation: Excited state is recorded in Plasma | Excited state --is recorded in--> Plasma (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004450 | Relations-Between-All Archive | Relation: Excited state is networked to Cell | Excited state --is networked to--> Cell (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004451 | Relations-Between-All Archive | Relation: Molecule contains Compound | Molecule --contains--> Compound (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004452 | Relations-Between-All Archive | Relation: Molecule is part of Reaction | Molecule --is part of--> Reaction (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004453 | Relations-Between-All Archive | Relation: Molecule transforms into Force | Molecule --transforms into--> Force (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004454 | Relations-Between-All Archive | Relation: Molecule causes Energy | Molecule --causes--> Energy (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004455 | Relations-Between-All Archive | Relation: Molecule depends on Electron | Molecule --depends on--> Electron (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004456 | Relations-Between-All Archive | Relation: Molecule interacts with Proton | Molecule --interacts with--> Proton (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004457 | Relations-Between-All Archive | Relation: Molecule attracts Neutron | Molecule --attracts--> Neutron (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004458 | Relations-Between-All Archive | Relation: Molecule repels Photon | Molecule --repels--> Photon (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004459 | Relations-Between-All Archive | Relation: Molecule balances Bond | Molecule --balances--> Bond (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004460 | Relations-Between-All Archive | Relation: Molecule opposes Solution | Molecule --opposes--> Solution (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004461 | Relations-Between-All Archive | Relation: Molecule scales with Acid | Molecule --scales with--> Acid (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004462 | Relations-Between-All Archive | Relation: Molecule inversely scales with Base | Molecule --inversely scales with--> Base (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004463 | Relations-Between-All Archive | Relation: Molecule transfers energy to Salt | Molecule --transfers energy to--> Salt (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004464 | Relations-Between-All Archive | Relation: Molecule transfers electrons to Gas | Molecule --transfers electrons to--> Gas (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004465 | Relations-Between-All Archive | Relation: Molecule transfers protons to Liquid | Molecule --transfers protons to--> Liquid (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004466 | Relations-Between-All Archive | Relation: Molecule is measured by Solid | Molecule --is measured by--> Solid (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004467 | Relations-Between-All Archive | Relation: Molecule is simulated by Plasma | Molecule --is simulated by--> Plasma (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004468 | Relations-Between-All Archive | Relation: Molecule is recorded in Cell | Molecule --is recorded in--> Cell (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004469 | Relations-Between-All Archive | Relation: Molecule is networked to Organism | Molecule --is networked to--> Organism (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004470 | Relations-Between-All Archive | Relation: Compound contains Reaction | Compound --contains--> Reaction (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004471 | Relations-Between-All Archive | Relation: Compound is part of Force | Compound --is part of--> Force (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004472 | Relations-Between-All Archive | Relation: Compound transforms into Energy | Compound --transforms into--> Energy (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004473 | Relations-Between-All Archive | Relation: Compound causes Electron | Compound --causes--> Electron (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004474 | Relations-Between-All Archive | Relation: Compound depends on Proton | Compound --depends on--> Proton (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004475 | Relations-Between-All Archive | Relation: Compound interacts with Neutron | Compound --interacts with--> Neutron (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004476 | Relations-Between-All Archive | Relation: Compound attracts Photon | Compound --attracts--> Photon (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004477 | Relations-Between-All Archive | Relation: Compound repels Bond | Compound --repels--> Bond (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004478 | Relations-Between-All Archive | Relation: Compound balances Solution | Compound --balances--> Solution (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004479 | Relations-Between-All Archive | Relation: Compound opposes Acid | Compound --opposes--> Acid (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004480 | Relations-Between-All Archive | Relation: Compound scales with Base | Compound --scales with--> Base (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004481 | Relations-Between-All Archive | Relation: Compound inversely scales with Salt | Compound --inversely scales with--> Salt (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004482 | Relations-Between-All Archive | Relation: Compound transfers energy to Gas | Compound --transfers energy to--> Gas (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004483 | Relations-Between-All Archive | Relation: Compound transfers electrons to Liquid | Compound --transfers electrons to--> Liquid (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004484 | Relations-Between-All Archive | Relation: Compound transfers protons to Solid | Compound --transfers protons to--> Solid (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004485 | Relations-Between-All Archive | Relation: Compound is measured by Plasma | Compound --is measured by--> Plasma (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004486 | Relations-Between-All Archive | Relation: Compound is simulated by Cell | Compound --is simulated by--> Cell (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004487 | Relations-Between-All Archive | Relation: Compound is recorded in Organism | Compound --is recorded in--> Organism (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004488 | Relations-Between-All Archive | Relation: Compound is networked to Earth | Compound --is networked to--> Earth (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004489 | Relations-Between-All Archive | Relation: Reaction contains Force | Reaction --contains--> Force (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004490 | Relations-Between-All Archive | Relation: Reaction is part of Energy | Reaction --is part of--> Energy (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004491 | Relations-Between-All Archive | Relation: Reaction transforms into Electron | Reaction --transforms into--> Electron (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004492 | Relations-Between-All Archive | Relation: Reaction causes Proton | Reaction --causes--> Proton (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004493 | Relations-Between-All Archive | Relation: Reaction depends on Neutron | Reaction --depends on--> Neutron (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004494 | Relations-Between-All Archive | Relation: Reaction interacts with Photon | Reaction --interacts with--> Photon (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004495 | Relations-Between-All Archive | Relation: Reaction attracts Bond | Reaction --attracts--> Bond (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004496 | Relations-Between-All Archive | Relation: Reaction repels Solution | Reaction --repels--> Solution (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004497 | Relations-Between-All Archive | Relation: Reaction balances Acid | Reaction --balances--> Acid (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004498 | Relations-Between-All Archive | Relation: Reaction opposes Base | Reaction --opposes--> Base (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004499 | Relations-Between-All Archive | Relation: Reaction scales with Salt | Reaction --scales with--> Salt (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004500 | Relations-Between-All Archive | Relation: Reaction inversely scales with Gas | Reaction --inversely scales with--> Gas (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004501 | Relations-Between-All Archive | Relation: Reaction transfers energy to Liquid | Reaction --transfers energy to--> Liquid (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004502 | Relations-Between-All Archive | Relation: Reaction transfers electrons to Solid | Reaction --transfers electrons to--> Solid (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004503 | Relations-Between-All Archive | Relation: Reaction transfers protons to Plasma | Reaction --transfers protons to--> Plasma (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004504 | Relations-Between-All Archive | Relation: Reaction is measured by Cell | Reaction --is measured by--> Cell (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004505 | Relations-Between-All Archive | Relation: Reaction is simulated by Organism | Reaction --is simulated by--> Organism (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004506 | Relations-Between-All Archive | Relation: Reaction is recorded in Earth | Reaction --is recorded in--> Earth (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004507 | Relations-Between-All Archive | Relation: Reaction is networked to Star | Reaction --is networked to--> Star (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004508 | Relations-Between-All Archive | Relation: Force contains Energy | Force --contains--> Energy (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004509 | Relations-Between-All Archive | Relation: Force is part of Electron | Force --is part of--> Electron (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004510 | Relations-Between-All Archive | Relation: Force transforms into Proton | Force --transforms into--> Proton (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004511 | Relations-Between-All Archive | Relation: Force causes Neutron | Force --causes--> Neutron (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004512 | Relations-Between-All Archive | Relation: Force depends on Photon | Force --depends on--> Photon (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004513 | Relations-Between-All Archive | Relation: Force interacts with Bond | Force --interacts with--> Bond (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004514 | Relations-Between-All Archive | Relation: Force attracts Solution | Force --attracts--> Solution (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004515 | Relations-Between-All Archive | Relation: Force repels Acid | Force --repels--> Acid (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004516 | Relations-Between-All Archive | Relation: Force balances Base | Force --balances--> Base (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004517 | Relations-Between-All Archive | Relation: Force opposes Salt | Force --opposes--> Salt (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004518 | Relations-Between-All Archive | Relation: Force scales with Gas | Force --scales with--> Gas (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004519 | Relations-Between-All Archive | Relation: Force inversely scales with Liquid | Force --inversely scales with--> Liquid (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004520 | Relations-Between-All Archive | Relation: Force transfers energy to Solid | Force --transfers energy to--> Solid (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004521 | Relations-Between-All Archive | Relation: Force transfers electrons to Plasma | Force --transfers electrons to--> Plasma (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004522 | Relations-Between-All Archive | Relation: Force transfers protons to Cell | Force --transfers protons to--> Cell (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004523 | Relations-Between-All Archive | Relation: Force is measured by Organism | Force --is measured by--> Organism (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004524 | Relations-Between-All Archive | Relation: Force is simulated by Earth | Force --is simulated by--> Earth (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004525 | Relations-Between-All Archive | Relation: Force is recorded in Star | Force --is recorded in--> Star (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004526 | Relations-Between-All Archive | Relation: Force is networked to System | Force --is networked to--> System (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004527 | Relations-Between-All Archive | Relation: Energy contains Electron | Energy --contains--> Electron (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004528 | Relations-Between-All Archive | Relation: Energy is part of Proton | Energy --is part of--> Proton (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004529 | Relations-Between-All Archive | Relation: Energy transforms into Neutron | Energy --transforms into--> Neutron (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004530 | Relations-Between-All Archive | Relation: Energy causes Photon | Energy --causes--> Photon (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004531 | Relations-Between-All Archive | Relation: Energy depends on Bond | Energy --depends on--> Bond (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004532 | Relations-Between-All Archive | Relation: Energy interacts with Solution | Energy --interacts with--> Solution (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004533 | Relations-Between-All Archive | Relation: Energy attracts Acid | Energy --attracts--> Acid (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004534 | Relations-Between-All Archive | Relation: Energy repels Base | Energy --repels--> Base (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004535 | Relations-Between-All Archive | Relation: Energy balances Salt | Energy --balances--> Salt (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004536 | Relations-Between-All Archive | Relation: Energy opposes Gas | Energy --opposes--> Gas (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004537 | Relations-Between-All Archive | Relation: Energy scales with Liquid | Energy --scales with--> Liquid (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004538 | Relations-Between-All Archive | Relation: Energy inversely scales with Solid | Energy --inversely scales with--> Solid (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004539 | Relations-Between-All Archive | Relation: Energy transfers energy to Plasma | Energy --transfers energy to--> Plasma (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004540 | Relations-Between-All Archive | Relation: Energy transfers electrons to Cell | Energy --transfers electrons to--> Cell (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004541 | Relations-Between-All Archive | Relation: Energy transfers protons to Organism | Energy --transfers protons to--> Organism (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004542 | Relations-Between-All Archive | Relation: Energy is measured by Earth | Energy --is measured by--> Earth (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004543 | Relations-Between-All Archive | Relation: Energy is simulated by Star | Energy --is simulated by--> Star (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004544 | Relations-Between-All Archive | Relation: Energy is recorded in System | Energy --is recorded in--> System (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004545 | Relations-Between-All Archive | Relation: Energy is networked to Database | Energy --is networked to--> Database (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004546 | Relations-Between-All Archive | Relation: Electron contains Proton | Electron --contains--> Proton (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004547 | Relations-Between-All Archive | Relation: Electron is part of Neutron | Electron --is part of--> Neutron (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004548 | Relations-Between-All Archive | Relation: Electron transforms into Photon | Electron --transforms into--> Photon (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004549 | Relations-Between-All Archive | Relation: Electron causes Bond | Electron --causes--> Bond (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004550 | Relations-Between-All Archive | Relation: Electron depends on Solution | Electron --depends on--> Solution (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004551 | Relations-Between-All Archive | Relation: Electron interacts with Acid | Electron --interacts with--> Acid (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004552 | Relations-Between-All Archive | Relation: Electron attracts Base | Electron --attracts--> Base (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004553 | Relations-Between-All Archive | Relation: Electron repels Salt | Electron --repels--> Salt (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004554 | Relations-Between-All Archive | Relation: Electron balances Gas | Electron --balances--> Gas (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004555 | Relations-Between-All Archive | Relation: Electron opposes Liquid | Electron --opposes--> Liquid (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004556 | Relations-Between-All Archive | Relation: Electron scales with Solid | Electron --scales with--> Solid (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004557 | Relations-Between-All Archive | Relation: Electron inversely scales with Plasma | Electron --inversely scales with--> Plasma (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004558 | Relations-Between-All Archive | Relation: Electron transfers energy to Cell | Electron --transfers energy to--> Cell (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004559 | Relations-Between-All Archive | Relation: Electron transfers electrons to Organism | Electron --transfers electrons to--> Organism (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004560 | Relations-Between-All Archive | Relation: Electron transfers protons to Earth | Electron --transfers protons to--> Earth (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004561 | Relations-Between-All Archive | Relation: Electron is measured by Star | Electron --is measured by--> Star (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004562 | Relations-Between-All Archive | Relation: Electron is simulated by System | Electron --is simulated by--> System (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004563 | Relations-Between-All Archive | Relation: Electron is recorded in Database | Electron --is recorded in--> Database (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004564 | Relations-Between-All Archive | Relation: Electron is networked to Website | Electron --is networked to--> Website (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004565 | Relations-Between-All Archive | Relation: Proton contains Neutron | Proton --contains--> Neutron (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004566 | Relations-Between-All Archive | Relation: Proton is part of Photon | Proton --is part of--> Photon (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004567 | Relations-Between-All Archive | Relation: Proton transforms into Bond | Proton --transforms into--> Bond (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004568 | Relations-Between-All Archive | Relation: Proton causes Solution | Proton --causes--> Solution (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004569 | Relations-Between-All Archive | Relation: Proton depends on Acid | Proton --depends on--> Acid (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004570 | Relations-Between-All Archive | Relation: Proton interacts with Base | Proton --interacts with--> Base (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004571 | Relations-Between-All Archive | Relation: Proton attracts Salt | Proton --attracts--> Salt (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004572 | Relations-Between-All Archive | Relation: Proton repels Gas | Proton --repels--> Gas (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004573 | Relations-Between-All Archive | Relation: Proton balances Liquid | Proton --balances--> Liquid (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004574 | Relations-Between-All Archive | Relation: Proton opposes Solid | Proton --opposes--> Solid (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004575 | Relations-Between-All Archive | Relation: Proton scales with Plasma | Proton --scales with--> Plasma (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004576 | Relations-Between-All Archive | Relation: Proton inversely scales with Cell | Proton --inversely scales with--> Cell (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004577 | Relations-Between-All Archive | Relation: Proton transfers energy to Organism | Proton --transfers energy to--> Organism (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004578 | Relations-Between-All Archive | Relation: Proton transfers electrons to Earth | Proton --transfers electrons to--> Earth (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004579 | Relations-Between-All Archive | Relation: Proton transfers protons to Star | Proton --transfers protons to--> Star (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004580 | Relations-Between-All Archive | Relation: Proton is measured by System | Proton --is measured by--> System (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004581 | Relations-Between-All Archive | Relation: Proton is simulated by Database | Proton --is simulated by--> Database (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004582 | Relations-Between-All Archive | Relation: Proton is recorded in Website | Proton --is recorded in--> Website (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004583 | Relations-Between-All Archive | Relation: Proton is networked to AI | Proton --is networked to--> AI (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004584 | Relations-Between-All Archive | Relation: Neutron contains Photon | Neutron --contains--> Photon (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004585 | Relations-Between-All Archive | Relation: Neutron is part of Bond | Neutron --is part of--> Bond (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004586 | Relations-Between-All Archive | Relation: Neutron transforms into Solution | Neutron --transforms into--> Solution (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004587 | Relations-Between-All Archive | Relation: Neutron causes Acid | Neutron --causes--> Acid (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004588 | Relations-Between-All Archive | Relation: Neutron depends on Base | Neutron --depends on--> Base (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004589 | Relations-Between-All Archive | Relation: Neutron interacts with Salt | Neutron --interacts with--> Salt (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004590 | Relations-Between-All Archive | Relation: Neutron attracts Gas | Neutron --attracts--> Gas (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004591 | Relations-Between-All Archive | Relation: Neutron repels Liquid | Neutron --repels--> Liquid (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004592 | Relations-Between-All Archive | Relation: Neutron balances Solid | Neutron --balances--> Solid (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004593 | Relations-Between-All Archive | Relation: Neutron opposes Plasma | Neutron --opposes--> Plasma (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004594 | Relations-Between-All Archive | Relation: Neutron scales with Cell | Neutron --scales with--> Cell (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004595 | Relations-Between-All Archive | Relation: Neutron inversely scales with Organism | Neutron --inversely scales with--> Organism (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004596 | Relations-Between-All Archive | Relation: Neutron transfers energy to Earth | Neutron --transfers energy to--> Earth (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004597 | Relations-Between-All Archive | Relation: Neutron transfers electrons to Star | Neutron --transfers electrons to--> Star (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004598 | Relations-Between-All Archive | Relation: Neutron transfers protons to System | Neutron --transfers protons to--> System (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004599 | Relations-Between-All Archive | Relation: Neutron is measured by Database | Neutron --is measured by--> Database (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004600 | Relations-Between-All Archive | Relation: Neutron is simulated by Website | Neutron --is simulated by--> Website (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004601 | Relations-Between-All Archive | Relation: Neutron is recorded in AI | Neutron --is recorded in--> AI (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004602 | Relations-Between-All Archive | Relation: Neutron is networked to Generator | Neutron --is networked to--> Generator (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004603 | Relations-Between-All Archive | Relation: Photon contains Bond | Photon --contains--> Bond (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004604 | Relations-Between-All Archive | Relation: Photon is part of Solution | Photon --is part of--> Solution (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004605 | Relations-Between-All Archive | Relation: Photon transforms into Acid | Photon --transforms into--> Acid (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004606 | Relations-Between-All Archive | Relation: Photon causes Base | Photon --causes--> Base (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004607 | Relations-Between-All Archive | Relation: Photon depends on Salt | Photon --depends on--> Salt (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004608 | Relations-Between-All Archive | Relation: Photon interacts with Gas | Photon --interacts with--> Gas (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004609 | Relations-Between-All Archive | Relation: Photon attracts Liquid | Photon --attracts--> Liquid (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004610 | Relations-Between-All Archive | Relation: Photon repels Solid | Photon --repels--> Solid (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004611 | Relations-Between-All Archive | Relation: Photon balances Plasma | Photon --balances--> Plasma (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004612 | Relations-Between-All Archive | Relation: Photon opposes Cell | Photon --opposes--> Cell (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004613 | Relations-Between-All Archive | Relation: Photon scales with Organism | Photon --scales with--> Organism (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004614 | Relations-Between-All Archive | Relation: Photon inversely scales with Earth | Photon --inversely scales with--> Earth (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004615 | Relations-Between-All Archive | Relation: Photon transfers energy to Star | Photon --transfers energy to--> Star (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004616 | Relations-Between-All Archive | Relation: Photon transfers electrons to System | Photon --transfers electrons to--> System (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004617 | Relations-Between-All Archive | Relation: Photon transfers protons to Database | Photon --transfers protons to--> Database (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004618 | Relations-Between-All Archive | Relation: Photon is measured by Website | Photon --is measured by--> Website (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004619 | Relations-Between-All Archive | Relation: Photon is simulated by AI | Photon --is simulated by--> AI (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004620 | Relations-Between-All Archive | Relation: Photon is recorded in Generator | Photon --is recorded in--> Generator (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004621 | Relations-Between-All Archive | Relation: Photon is networked to Master Singularity | Photon --is networked to--> Master Singularity (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004622 | Relations-Between-All Archive | Relation: Bond contains Solution | Bond --contains--> Solution (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004623 | Relations-Between-All Archive | Relation: Bond is part of Acid | Bond --is part of--> Acid (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004624 | Relations-Between-All Archive | Relation: Bond transforms into Base | Bond --transforms into--> Base (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004625 | Relations-Between-All Archive | Relation: Bond causes Salt | Bond --causes--> Salt (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004626 | Relations-Between-All Archive | Relation: Bond depends on Gas | Bond --depends on--> Gas (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004627 | Relations-Between-All Archive | Relation: Bond interacts with Liquid | Bond --interacts with--> Liquid (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004628 | Relations-Between-All Archive | Relation: Bond attracts Solid | Bond --attracts--> Solid (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004629 | Relations-Between-All Archive | Relation: Bond repels Plasma | Bond --repels--> Plasma (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004630 | Relations-Between-All Archive | Relation: Bond balances Cell | Bond --balances--> Cell (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004631 | Relations-Between-All Archive | Relation: Bond opposes Organism | Bond --opposes--> Organism (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004632 | Relations-Between-All Archive | Relation: Bond scales with Earth | Bond --scales with--> Earth (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004633 | Relations-Between-All Archive | Relation: Bond inversely scales with Star | Bond --inversely scales with--> Star (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004634 | Relations-Between-All Archive | Relation: Bond transfers energy to System | Bond --transfers energy to--> System (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004635 | Relations-Between-All Archive | Relation: Bond transfers electrons to Database | Bond --transfers electrons to--> Database (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004636 | Relations-Between-All Archive | Relation: Bond transfers protons to Website | Bond --transfers protons to--> Website (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004637 | Relations-Between-All Archive | Relation: Bond is measured by AI | Bond --is measured by--> AI (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004638 | Relations-Between-All Archive | Relation: Bond is simulated by Generator | Bond --is simulated by--> Generator (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004639 | Relations-Between-All Archive | Relation: Bond is recorded in Master Singularity | Bond --is recorded in--> Master Singularity (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004640 | Relations-Between-All Archive | Relation: Bond is networked to Atom | Bond --is networked to--> Atom (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004641 | Relations-Between-All Archive | Relation: Solution contains Acid | Solution --contains--> Acid (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004642 | Relations-Between-All Archive | Relation: Solution is part of Base | Solution --is part of--> Base (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004643 | Relations-Between-All Archive | Relation: Solution transforms into Salt | Solution --transforms into--> Salt (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004644 | Relations-Between-All Archive | Relation: Solution causes Gas | Solution --causes--> Gas (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004645 | Relations-Between-All Archive | Relation: Solution depends on Liquid | Solution --depends on--> Liquid (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004646 | Relations-Between-All Archive | Relation: Solution interacts with Solid | Solution --interacts with--> Solid (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004647 | Relations-Between-All Archive | Relation: Solution attracts Plasma | Solution --attracts--> Plasma (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004648 | Relations-Between-All Archive | Relation: Solution repels Cell | Solution --repels--> Cell (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004649 | Relations-Between-All Archive | Relation: Solution balances Organism | Solution --balances--> Organism (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004650 | Relations-Between-All Archive | Relation: Solution opposes Earth | Solution --opposes--> Earth (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004651 | Relations-Between-All Archive | Relation: Solution scales with Star | Solution --scales with--> Star (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004652 | Relations-Between-All Archive | Relation: Solution inversely scales with System | Solution --inversely scales with--> System (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004653 | Relations-Between-All Archive | Relation: Solution transfers energy to Database | Solution --transfers energy to--> Database (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004654 | Relations-Between-All Archive | Relation: Solution transfers electrons to Website | Solution --transfers electrons to--> Website (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004655 | Relations-Between-All Archive | Relation: Solution transfers protons to AI | Solution --transfers protons to--> AI (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004656 | Relations-Between-All Archive | Relation: Solution is measured by Generator | Solution --is measured by--> Generator (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004657 | Relations-Between-All Archive | Relation: Solution is simulated by Master Singularity | Solution --is simulated by--> Master Singularity (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004658 | Relations-Between-All Archive | Relation: Solution is recorded in Atom | Solution --is recorded in--> Atom (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004659 | Relations-Between-All Archive | Relation: Solution is networked to Element | Solution --is networked to--> Element (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004660 | Relations-Between-All Archive | Relation: Acid contains Base | Acid --contains--> Base (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004661 | Relations-Between-All Archive | Relation: Acid is part of Salt | Acid --is part of--> Salt (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004662 | Relations-Between-All Archive | Relation: Acid transforms into Gas | Acid --transforms into--> Gas (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004663 | Relations-Between-All Archive | Relation: Acid causes Liquid | Acid --causes--> Liquid (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004664 | Relations-Between-All Archive | Relation: Acid depends on Solid | Acid --depends on--> Solid (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004665 | Relations-Between-All Archive | Relation: Acid interacts with Plasma | Acid --interacts with--> Plasma (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004666 | Relations-Between-All Archive | Relation: Acid attracts Cell | Acid --attracts--> Cell (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004667 | Relations-Between-All Archive | Relation: Acid repels Organism | Acid --repels--> Organism (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004668 | Relations-Between-All Archive | Relation: Acid balances Earth | Acid --balances--> Earth (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004669 | Relations-Between-All Archive | Relation: Acid opposes Star | Acid --opposes--> Star (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004670 | Relations-Between-All Archive | Relation: Acid scales with System | Acid --scales with--> System (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004671 | Relations-Between-All Archive | Relation: Acid inversely scales with Database | Acid --inversely scales with--> Database (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004672 | Relations-Between-All Archive | Relation: Acid transfers energy to Website | Acid --transfers energy to--> Website (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004673 | Relations-Between-All Archive | Relation: Acid transfers electrons to AI | Acid --transfers electrons to--> AI (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004674 | Relations-Between-All Archive | Relation: Acid transfers protons to Generator | Acid --transfers protons to--> Generator (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004675 | Relations-Between-All Archive | Relation: Acid is measured by Master Singularity | Acid --is measured by--> Master Singularity (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004676 | Relations-Between-All Archive | Relation: Acid is simulated by Atom | Acid --is simulated by--> Atom (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004677 | Relations-Between-All Archive | Relation: Acid is recorded in Element | Acid --is recorded in--> Element (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004678 | Relations-Between-All Archive | Relation: Acid is networked to Ion | Acid --is networked to--> Ion (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004679 | Relations-Between-All Archive | Relation: Base contains Salt | Base --contains--> Salt (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004680 | Relations-Between-All Archive | Relation: Base is part of Gas | Base --is part of--> Gas (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004681 | Relations-Between-All Archive | Relation: Base transforms into Liquid | Base --transforms into--> Liquid (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004682 | Relations-Between-All Archive | Relation: Base causes Solid | Base --causes--> Solid (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004683 | Relations-Between-All Archive | Relation: Base depends on Plasma | Base --depends on--> Plasma (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004684 | Relations-Between-All Archive | Relation: Base interacts with Cell | Base --interacts with--> Cell (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004685 | Relations-Between-All Archive | Relation: Base attracts Organism | Base --attracts--> Organism (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004686 | Relations-Between-All Archive | Relation: Base repels Earth | Base --repels--> Earth (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004687 | Relations-Between-All Archive | Relation: Base balances Star | Base --balances--> Star (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004688 | Relations-Between-All Archive | Relation: Base opposes System | Base --opposes--> System (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004689 | Relations-Between-All Archive | Relation: Base scales with Database | Base --scales with--> Database (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004690 | Relations-Between-All Archive | Relation: Base inversely scales with Website | Base --inversely scales with--> Website (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004691 | Relations-Between-All Archive | Relation: Base transfers energy to AI | Base --transfers energy to--> AI (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004692 | Relations-Between-All Archive | Relation: Base transfers electrons to Generator | Base --transfers electrons to--> Generator (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004693 | Relations-Between-All Archive | Relation: Base transfers protons to Master Singularity | Base --transfers protons to--> Master Singularity (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004694 | Relations-Between-All Archive | Relation: Base is measured by Atom | Base --is measured by--> Atom (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004695 | Relations-Between-All Archive | Relation: Base is simulated by Element | Base --is simulated by--> Element (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004696 | Relations-Between-All Archive | Relation: Base is recorded in Ion | Base --is recorded in--> Ion (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004697 | Relations-Between-All Archive | Relation: Base is networked to Isotope | Base --is networked to--> Isotope (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004698 | Relations-Between-All Archive | Relation: Salt contains Gas | Salt --contains--> Gas (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004699 | Relations-Between-All Archive | Relation: Salt is part of Liquid | Salt --is part of--> Liquid (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004700 | Relations-Between-All Archive | Relation: Salt transforms into Solid | Salt --transforms into--> Solid (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004701 | Relations-Between-All Archive | Relation: Salt causes Plasma | Salt --causes--> Plasma (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004702 | Relations-Between-All Archive | Relation: Salt depends on Cell | Salt --depends on--> Cell (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004703 | Relations-Between-All Archive | Relation: Salt interacts with Organism | Salt --interacts with--> Organism (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004704 | Relations-Between-All Archive | Relation: Salt attracts Earth | Salt --attracts--> Earth (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004705 | Relations-Between-All Archive | Relation: Salt repels Star | Salt --repels--> Star (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004706 | Relations-Between-All Archive | Relation: Salt balances System | Salt --balances--> System (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004707 | Relations-Between-All Archive | Relation: Salt opposes Database | Salt --opposes--> Database (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004708 | Relations-Between-All Archive | Relation: Salt scales with Website | Salt --scales with--> Website (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004709 | Relations-Between-All Archive | Relation: Salt inversely scales with AI | Salt --inversely scales with--> AI (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004710 | Relations-Between-All Archive | Relation: Salt transfers energy to Generator | Salt --transfers energy to--> Generator (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004711 | Relations-Between-All Archive | Relation: Salt transfers electrons to Master Singularity | Salt --transfers electrons to--> Master Singularity (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004712 | Relations-Between-All Archive | Relation: Salt transfers protons to Atom | Salt --transfers protons to--> Atom (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004713 | Relations-Between-All Archive | Relation: Salt is measured by Element | Salt --is measured by--> Element (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004714 | Relations-Between-All Archive | Relation: Salt is simulated by Ion | Salt --is simulated by--> Ion (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004715 | Relations-Between-All Archive | Relation: Salt is recorded in Isotope | Salt --is recorded in--> Isotope (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004716 | Relations-Between-All Archive | Relation: Salt is networked to Excited state | Salt --is networked to--> Excited state (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004717 | Relations-Between-All Archive | Relation: Gas contains Liquid | Gas --contains--> Liquid (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004718 | Relations-Between-All Archive | Relation: Gas is part of Solid | Gas --is part of--> Solid (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004719 | Relations-Between-All Archive | Relation: Gas transforms into Plasma | Gas --transforms into--> Plasma (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004720 | Relations-Between-All Archive | Relation: Gas causes Cell | Gas --causes--> Cell (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004721 | Relations-Between-All Archive | Relation: Gas depends on Organism | Gas --depends on--> Organism (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004722 | Relations-Between-All Archive | Relation: Gas interacts with Earth | Gas --interacts with--> Earth (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004723 | Relations-Between-All Archive | Relation: Gas attracts Star | Gas --attracts--> Star (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004724 | Relations-Between-All Archive | Relation: Gas repels System | Gas --repels--> System (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004725 | Relations-Between-All Archive | Relation: Gas balances Database | Gas --balances--> Database (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004726 | Relations-Between-All Archive | Relation: Gas opposes Website | Gas --opposes--> Website (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004727 | Relations-Between-All Archive | Relation: Gas scales with AI | Gas --scales with--> AI (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004728 | Relations-Between-All Archive | Relation: Gas inversely scales with Generator | Gas --inversely scales with--> Generator (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004729 | Relations-Between-All Archive | Relation: Gas transfers energy to Master Singularity | Gas --transfers energy to--> Master Singularity (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004730 | Relations-Between-All Archive | Relation: Gas transfers electrons to Atom | Gas --transfers electrons to--> Atom (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004731 | Relations-Between-All Archive | Relation: Gas transfers protons to Element | Gas --transfers protons to--> Element (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004732 | Relations-Between-All Archive | Relation: Gas is measured by Ion | Gas --is measured by--> Ion (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004733 | Relations-Between-All Archive | Relation: Gas is simulated by Isotope | Gas --is simulated by--> Isotope (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004734 | Relations-Between-All Archive | Relation: Gas is recorded in Excited state | Gas --is recorded in--> Excited state (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004735 | Relations-Between-All Archive | Relation: Gas is networked to Molecule | Gas --is networked to--> Molecule (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004736 | Relations-Between-All Archive | Relation: Liquid contains Solid | Liquid --contains--> Solid (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004737 | Relations-Between-All Archive | Relation: Liquid is part of Plasma | Liquid --is part of--> Plasma (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004738 | Relations-Between-All Archive | Relation: Liquid transforms into Cell | Liquid --transforms into--> Cell (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004739 | Relations-Between-All Archive | Relation: Liquid causes Organism | Liquid --causes--> Organism (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004740 | Relations-Between-All Archive | Relation: Liquid depends on Earth | Liquid --depends on--> Earth (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004741 | Relations-Between-All Archive | Relation: Liquid interacts with Star | Liquid --interacts with--> Star (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004742 | Relations-Between-All Archive | Relation: Liquid attracts System | Liquid --attracts--> System (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004743 | Relations-Between-All Archive | Relation: Liquid repels Database | Liquid --repels--> Database (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004744 | Relations-Between-All Archive | Relation: Liquid balances Website | Liquid --balances--> Website (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004745 | Relations-Between-All Archive | Relation: Liquid opposes AI | Liquid --opposes--> AI (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004746 | Relations-Between-All Archive | Relation: Liquid scales with Generator | Liquid --scales with--> Generator (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004747 | Relations-Between-All Archive | Relation: Liquid inversely scales with Master Singularity | Liquid --inversely scales with--> Master Singularity (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004748 | Relations-Between-All Archive | Relation: Liquid transfers energy to Atom | Liquid --transfers energy to--> Atom (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004749 | Relations-Between-All Archive | Relation: Liquid transfers electrons to Element | Liquid --transfers electrons to--> Element (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004750 | Relations-Between-All Archive | Relation: Liquid transfers protons to Ion | Liquid --transfers protons to--> Ion (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004751 | Relations-Between-All Archive | Relation: Liquid is measured by Isotope | Liquid --is measured by--> Isotope (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004752 | Relations-Between-All Archive | Relation: Liquid is simulated by Excited state | Liquid --is simulated by--> Excited state (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004753 | Relations-Between-All Archive | Relation: Liquid is recorded in Molecule | Liquid --is recorded in--> Molecule (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004754 | Relations-Between-All Archive | Relation: Liquid is networked to Compound | Liquid --is networked to--> Compound (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004755 | Relations-Between-All Archive | Relation: Solid contains Plasma | Solid --contains--> Plasma (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004756 | Relations-Between-All Archive | Relation: Solid is part of Cell | Solid --is part of--> Cell (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004757 | Relations-Between-All Archive | Relation: Solid transforms into Organism | Solid --transforms into--> Organism (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004758 | Relations-Between-All Archive | Relation: Solid causes Earth | Solid --causes--> Earth (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004759 | Relations-Between-All Archive | Relation: Solid depends on Star | Solid --depends on--> Star (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004760 | Relations-Between-All Archive | Relation: Solid interacts with System | Solid --interacts with--> System (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004761 | Relations-Between-All Archive | Relation: Solid attracts Database | Solid --attracts--> Database (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004762 | Relations-Between-All Archive | Relation: Solid repels Website | Solid --repels--> Website (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004763 | Relations-Between-All Archive | Relation: Solid balances AI | Solid --balances--> AI (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004764 | Relations-Between-All Archive | Relation: Solid opposes Generator | Solid --opposes--> Generator (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004765 | Relations-Between-All Archive | Relation: Solid scales with Master Singularity | Solid --scales with--> Master Singularity (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004766 | Relations-Between-All Archive | Relation: Solid inversely scales with Atom | Solid --inversely scales with--> Atom (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004767 | Relations-Between-All Archive | Relation: Solid transfers energy to Element | Solid --transfers energy to--> Element (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004768 | Relations-Between-All Archive | Relation: Solid transfers electrons to Ion | Solid --transfers electrons to--> Ion (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004769 | Relations-Between-All Archive | Relation: Solid transfers protons to Isotope | Solid --transfers protons to--> Isotope (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004770 | Relations-Between-All Archive | Relation: Solid is measured by Excited state | Solid --is measured by--> Excited state (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004771 | Relations-Between-All Archive | Relation: Solid is simulated by Molecule | Solid --is simulated by--> Molecule (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004772 | Relations-Between-All Archive | Relation: Solid is recorded in Compound | Solid --is recorded in--> Compound (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004773 | Relations-Between-All Archive | Relation: Solid is networked to Reaction | Solid --is networked to--> Reaction (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004774 | Relations-Between-All Archive | Relation: Plasma contains Cell | Plasma --contains--> Cell (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004775 | Relations-Between-All Archive | Relation: Plasma is part of Organism | Plasma --is part of--> Organism (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004776 | Relations-Between-All Archive | Relation: Plasma transforms into Earth | Plasma --transforms into--> Earth (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004777 | Relations-Between-All Archive | Relation: Plasma causes Star | Plasma --causes--> Star (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004778 | Relations-Between-All Archive | Relation: Plasma depends on System | Plasma --depends on--> System (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004779 | Relations-Between-All Archive | Relation: Plasma interacts with Database | Plasma --interacts with--> Database (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004780 | Relations-Between-All Archive | Relation: Plasma attracts Website | Plasma --attracts--> Website (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004781 | Relations-Between-All Archive | Relation: Plasma repels AI | Plasma --repels--> AI (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004782 | Relations-Between-All Archive | Relation: Plasma balances Generator | Plasma --balances--> Generator (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004783 | Relations-Between-All Archive | Relation: Plasma opposes Master Singularity | Plasma --opposes--> Master Singularity (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004784 | Relations-Between-All Archive | Relation: Plasma scales with Atom | Plasma --scales with--> Atom (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004785 | Relations-Between-All Archive | Relation: Plasma inversely scales with Element | Plasma --inversely scales with--> Element (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004786 | Relations-Between-All Archive | Relation: Plasma transfers energy to Ion | Plasma --transfers energy to--> Ion (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004787 | Relations-Between-All Archive | Relation: Plasma transfers electrons to Isotope | Plasma --transfers electrons to--> Isotope (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004788 | Relations-Between-All Archive | Relation: Plasma transfers protons to Excited state | Plasma --transfers protons to--> Excited state (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004789 | Relations-Between-All Archive | Relation: Plasma is measured by Molecule | Plasma --is measured by--> Molecule (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004790 | Relations-Between-All Archive | Relation: Plasma is simulated by Compound | Plasma --is simulated by--> Compound (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004791 | Relations-Between-All Archive | Relation: Plasma is recorded in Reaction | Plasma --is recorded in--> Reaction (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004792 | Relations-Between-All Archive | Relation: Plasma is networked to Force | Plasma --is networked to--> Force (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004793 | Relations-Between-All Archive | Relation: Cell contains Organism | Cell --contains--> Organism (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004794 | Relations-Between-All Archive | Relation: Cell is part of Earth | Cell --is part of--> Earth (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004795 | Relations-Between-All Archive | Relation: Cell transforms into Star | Cell --transforms into--> Star (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004796 | Relations-Between-All Archive | Relation: Cell causes System | Cell --causes--> System (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004797 | Relations-Between-All Archive | Relation: Cell depends on Database | Cell --depends on--> Database (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004798 | Relations-Between-All Archive | Relation: Cell interacts with Website | Cell --interacts with--> Website (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004799 | Relations-Between-All Archive | Relation: Cell attracts AI | Cell --attracts--> AI (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004800 | Relations-Between-All Archive | Relation: Cell repels Generator | Cell --repels--> Generator (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004801 | Relations-Between-All Archive | Relation: Cell balances Master Singularity | Cell --balances--> Master Singularity (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004802 | Relations-Between-All Archive | Relation: Cell opposes Atom | Cell --opposes--> Atom (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004803 | Relations-Between-All Archive | Relation: Cell scales with Element | Cell --scales with--> Element (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004804 | Relations-Between-All Archive | Relation: Cell inversely scales with Ion | Cell --inversely scales with--> Ion (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004805 | Relations-Between-All Archive | Relation: Cell transfers energy to Isotope | Cell --transfers energy to--> Isotope (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004806 | Relations-Between-All Archive | Relation: Cell transfers electrons to Excited state | Cell --transfers electrons to--> Excited state (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004807 | Relations-Between-All Archive | Relation: Cell transfers protons to Molecule | Cell --transfers protons to--> Molecule (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004808 | Relations-Between-All Archive | Relation: Cell is measured by Compound | Cell --is measured by--> Compound (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004809 | Relations-Between-All Archive | Relation: Cell is simulated by Reaction | Cell --is simulated by--> Reaction (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004810 | Relations-Between-All Archive | Relation: Cell is recorded in Force | Cell --is recorded in--> Force (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004811 | Relations-Between-All Archive | Relation: Cell is networked to Energy | Cell --is networked to--> Energy (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004812 | Relations-Between-All Archive | Relation: Organism contains Earth | Organism --contains--> Earth (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004813 | Relations-Between-All Archive | Relation: Organism is part of Star | Organism --is part of--> Star (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004814 | Relations-Between-All Archive | Relation: Organism transforms into System | Organism --transforms into--> System (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004815 | Relations-Between-All Archive | Relation: Organism causes Database | Organism --causes--> Database (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004816 | Relations-Between-All Archive | Relation: Organism depends on Website | Organism --depends on--> Website (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004817 | Relations-Between-All Archive | Relation: Organism interacts with AI | Organism --interacts with--> AI (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004818 | Relations-Between-All Archive | Relation: Organism attracts Generator | Organism --attracts--> Generator (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004819 | Relations-Between-All Archive | Relation: Organism repels Master Singularity | Organism --repels--> Master Singularity (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004820 | Relations-Between-All Archive | Relation: Organism balances Atom | Organism --balances--> Atom (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004821 | Relations-Between-All Archive | Relation: Organism opposes Element | Organism --opposes--> Element (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004822 | Relations-Between-All Archive | Relation: Organism scales with Ion | Organism --scales with--> Ion (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004823 | Relations-Between-All Archive | Relation: Organism inversely scales with Isotope | Organism --inversely scales with--> Isotope (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004824 | Relations-Between-All Archive | Relation: Organism transfers energy to Excited state | Organism --transfers energy to--> Excited state (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004825 | Relations-Between-All Archive | Relation: Organism transfers electrons to Molecule | Organism --transfers electrons to--> Molecule (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004826 | Relations-Between-All Archive | Relation: Organism transfers protons to Compound | Organism --transfers protons to--> Compound (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004827 | Relations-Between-All Archive | Relation: Organism is measured by Reaction | Organism --is measured by--> Reaction (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004828 | Relations-Between-All Archive | Relation: Organism is simulated by Force | Organism --is simulated by--> Force (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004829 | Relations-Between-All Archive | Relation: Organism is recorded in Energy | Organism --is recorded in--> Energy (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004830 | Relations-Between-All Archive | Relation: Organism is networked to Electron | Organism --is networked to--> Electron (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004831 | Relations-Between-All Archive | Relation: Earth contains Star | Earth --contains--> Star (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004832 | Relations-Between-All Archive | Relation: Earth is part of System | Earth --is part of--> System (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004833 | Relations-Between-All Archive | Relation: Earth transforms into Database | Earth --transforms into--> Database (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004834 | Relations-Between-All Archive | Relation: Earth causes Website | Earth --causes--> Website (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004835 | Relations-Between-All Archive | Relation: Earth depends on AI | Earth --depends on--> AI (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004836 | Relations-Between-All Archive | Relation: Earth interacts with Generator | Earth --interacts with--> Generator (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004837 | Relations-Between-All Archive | Relation: Earth attracts Master Singularity | Earth --attracts--> Master Singularity (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004838 | Relations-Between-All Archive | Relation: Earth repels Atom | Earth --repels--> Atom (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004839 | Relations-Between-All Archive | Relation: Earth balances Element | Earth --balances--> Element (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004840 | Relations-Between-All Archive | Relation: Earth opposes Ion | Earth --opposes--> Ion (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004841 | Relations-Between-All Archive | Relation: Earth scales with Isotope | Earth --scales with--> Isotope (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004842 | Relations-Between-All Archive | Relation: Earth inversely scales with Excited state | Earth --inversely scales with--> Excited state (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004843 | Relations-Between-All Archive | Relation: Earth transfers energy to Molecule | Earth --transfers energy to--> Molecule (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004844 | Relations-Between-All Archive | Relation: Earth transfers electrons to Compound | Earth --transfers electrons to--> Compound (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004845 | Relations-Between-All Archive | Relation: Earth transfers protons to Reaction | Earth --transfers protons to--> Reaction (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004846 | Relations-Between-All Archive | Relation: Earth is measured by Force | Earth --is measured by--> Force (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004847 | Relations-Between-All Archive | Relation: Earth is simulated by Energy | Earth --is simulated by--> Energy (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004848 | Relations-Between-All Archive | Relation: Earth is recorded in Electron | Earth --is recorded in--> Electron (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004849 | Relations-Between-All Archive | Relation: Earth is networked to Proton | Earth --is networked to--> Proton (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004850 | Relations-Between-All Archive | Relation: Star contains System | Star --contains--> System (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004851 | Relations-Between-All Archive | Relation: Star is part of Database | Star --is part of--> Database (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004852 | Relations-Between-All Archive | Relation: Star transforms into Website | Star --transforms into--> Website (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004853 | Relations-Between-All Archive | Relation: Star causes AI | Star --causes--> AI (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004854 | Relations-Between-All Archive | Relation: Star depends on Generator | Star --depends on--> Generator (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004855 | Relations-Between-All Archive | Relation: Star interacts with Master Singularity | Star --interacts with--> Master Singularity (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004856 | Relations-Between-All Archive | Relation: Star attracts Atom | Star --attracts--> Atom (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004857 | Relations-Between-All Archive | Relation: Star repels Element | Star --repels--> Element (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004858 | Relations-Between-All Archive | Relation: Star balances Ion | Star --balances--> Ion (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004859 | Relations-Between-All Archive | Relation: Star opposes Isotope | Star --opposes--> Isotope (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004860 | Relations-Between-All Archive | Relation: Star scales with Excited state | Star --scales with--> Excited state (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004861 | Relations-Between-All Archive | Relation: Star inversely scales with Molecule | Star --inversely scales with--> Molecule (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004862 | Relations-Between-All Archive | Relation: Star transfers energy to Compound | Star --transfers energy to--> Compound (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004863 | Relations-Between-All Archive | Relation: Star transfers electrons to Reaction | Star --transfers electrons to--> Reaction (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004864 | Relations-Between-All Archive | Relation: Star transfers protons to Force | Star --transfers protons to--> Force (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004865 | Relations-Between-All Archive | Relation: Star is measured by Energy | Star --is measured by--> Energy (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004866 | Relations-Between-All Archive | Relation: Star is simulated by Electron | Star --is simulated by--> Electron (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004867 | Relations-Between-All Archive | Relation: Star is recorded in Proton | Star --is recorded in--> Proton (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004868 | Relations-Between-All Archive | Relation: Star is networked to Neutron | Star --is networked to--> Neutron (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004869 | Relations-Between-All Archive | Relation: System contains Database | System --contains--> Database (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004870 | Relations-Between-All Archive | Relation: System is part of Website | System --is part of--> Website (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004871 | Relations-Between-All Archive | Relation: System transforms into AI | System --transforms into--> AI (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004872 | Relations-Between-All Archive | Relation: System causes Generator | System --causes--> Generator (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004873 | Relations-Between-All Archive | Relation: System depends on Master Singularity | System --depends on--> Master Singularity (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004874 | Relations-Between-All Archive | Relation: System interacts with Atom | System --interacts with--> Atom (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004875 | Relations-Between-All Archive | Relation: System attracts Element | System --attracts--> Element (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004876 | Relations-Between-All Archive | Relation: System repels Ion | System --repels--> Ion (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004877 | Relations-Between-All Archive | Relation: System balances Isotope | System --balances--> Isotope (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004878 | Relations-Between-All Archive | Relation: System opposes Excited state | System --opposes--> Excited state (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004879 | Relations-Between-All Archive | Relation: System scales with Molecule | System --scales with--> Molecule (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004880 | Relations-Between-All Archive | Relation: System inversely scales with Compound | System --inversely scales with--> Compound (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004881 | Relations-Between-All Archive | Relation: System transfers energy to Reaction | System --transfers energy to--> Reaction (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004882 | Relations-Between-All Archive | Relation: System transfers electrons to Force | System --transfers electrons to--> Force (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004883 | Relations-Between-All Archive | Relation: System transfers protons to Energy | System --transfers protons to--> Energy (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004884 | Relations-Between-All Archive | Relation: System is measured by Electron | System --is measured by--> Electron (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004885 | Relations-Between-All Archive | Relation: System is simulated by Proton | System --is simulated by--> Proton (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004886 | Relations-Between-All Archive | Relation: System is recorded in Neutron | System --is recorded in--> Neutron (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004887 | Relations-Between-All Archive | Relation: System is networked to Photon | System --is networked to--> Photon (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004888 | Relations-Between-All Archive | Relation: Database contains Website | Database --contains--> Website (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004889 | Relations-Between-All Archive | Relation: Database is part of AI | Database --is part of--> AI (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004890 | Relations-Between-All Archive | Relation: Database transforms into Generator | Database --transforms into--> Generator (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004891 | Relations-Between-All Archive | Relation: Database causes Master Singularity | Database --causes--> Master Singularity (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004892 | Relations-Between-All Archive | Relation: Database depends on Atom | Database --depends on--> Atom (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004893 | Relations-Between-All Archive | Relation: Database interacts with Element | Database --interacts with--> Element (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004894 | Relations-Between-All Archive | Relation: Database attracts Ion | Database --attracts--> Ion (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004895 | Relations-Between-All Archive | Relation: Database repels Isotope | Database --repels--> Isotope (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004896 | Relations-Between-All Archive | Relation: Database balances Excited state | Database --balances--> Excited state (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004897 | Relations-Between-All Archive | Relation: Database opposes Molecule | Database --opposes--> Molecule (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004898 | Relations-Between-All Archive | Relation: Database scales with Compound | Database --scales with--> Compound (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004899 | Relations-Between-All Archive | Relation: Database inversely scales with Reaction | Database --inversely scales with--> Reaction (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004900 | Relations-Between-All Archive | Relation: Database transfers energy to Force | Database --transfers energy to--> Force (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004901 | Relations-Between-All Archive | Relation: Database transfers electrons to Energy | Database --transfers electrons to--> Energy (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004902 | Relations-Between-All Archive | Relation: Database transfers protons to Electron | Database --transfers protons to--> Electron (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004903 | Relations-Between-All Archive | Relation: Database is measured by Proton | Database --is measured by--> Proton (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004904 | Relations-Between-All Archive | Relation: Database is simulated by Neutron | Database --is simulated by--> Neutron (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004905 | Relations-Between-All Archive | Relation: Database is recorded in Photon | Database --is recorded in--> Photon (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004906 | Relations-Between-All Archive | Relation: Database is networked to Bond | Database --is networked to--> Bond (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004907 | Relations-Between-All Archive | Relation: Website contains AI | Website --contains--> AI (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004908 | Relations-Between-All Archive | Relation: Website is part of Generator | Website --is part of--> Generator (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004909 | Relations-Between-All Archive | Relation: Website transforms into Master Singularity | Website --transforms into--> Master Singularity (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004910 | Relations-Between-All Archive | Relation: Website causes Atom | Website --causes--> Atom (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004911 | Relations-Between-All Archive | Relation: Website depends on Element | Website --depends on--> Element (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004912 | Relations-Between-All Archive | Relation: Website interacts with Ion | Website --interacts with--> Ion (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004913 | Relations-Between-All Archive | Relation: Website attracts Isotope | Website --attracts--> Isotope (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004914 | Relations-Between-All Archive | Relation: Website repels Excited state | Website --repels--> Excited state (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004915 | Relations-Between-All Archive | Relation: Website balances Molecule | Website --balances--> Molecule (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004916 | Relations-Between-All Archive | Relation: Website opposes Compound | Website --opposes--> Compound (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004917 | Relations-Between-All Archive | Relation: Website scales with Reaction | Website --scales with--> Reaction (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004918 | Relations-Between-All Archive | Relation: Website inversely scales with Force | Website --inversely scales with--> Force (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004919 | Relations-Between-All Archive | Relation: Website transfers energy to Energy | Website --transfers energy to--> Energy (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004920 | Relations-Between-All Archive | Relation: Website transfers electrons to Electron | Website --transfers electrons to--> Electron (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004921 | Relations-Between-All Archive | Relation: Website transfers protons to Proton | Website --transfers protons to--> Proton (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004922 | Relations-Between-All Archive | Relation: Website is measured by Neutron | Website --is measured by--> Neutron (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004923 | Relations-Between-All Archive | Relation: Website is simulated by Photon | Website --is simulated by--> Photon (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004924 | Relations-Between-All Archive | Relation: Website is recorded in Bond | Website --is recorded in--> Bond (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004925 | Relations-Between-All Archive | Relation: Website is networked to Solution | Website --is networked to--> Solution (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004926 | Relations-Between-All Archive | Relation: AI contains Generator | AI --contains--> Generator (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004927 | Relations-Between-All Archive | Relation: AI is part of Master Singularity | AI --is part of--> Master Singularity (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004928 | Relations-Between-All Archive | Relation: AI transforms into Atom | AI --transforms into--> Atom (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004929 | Relations-Between-All Archive | Relation: AI causes Element | AI --causes--> Element (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004930 | Relations-Between-All Archive | Relation: AI depends on Ion | AI --depends on--> Ion (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004931 | Relations-Between-All Archive | Relation: AI interacts with Isotope | AI --interacts with--> Isotope (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004932 | Relations-Between-All Archive | Relation: AI attracts Excited state | AI --attracts--> Excited state (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004933 | Relations-Between-All Archive | Relation: AI repels Molecule | AI --repels--> Molecule (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004934 | Relations-Between-All Archive | Relation: AI balances Compound | AI --balances--> Compound (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004935 | Relations-Between-All Archive | Relation: AI opposes Reaction | AI --opposes--> Reaction (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004936 | Relations-Between-All Archive | Relation: AI scales with Force | AI --scales with--> Force (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004937 | Relations-Between-All Archive | Relation: AI inversely scales with Energy | AI --inversely scales with--> Energy (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004938 | Relations-Between-All Archive | Relation: AI transfers energy to Electron | AI --transfers energy to--> Electron (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004939 | Relations-Between-All Archive | Relation: AI transfers electrons to Proton | AI --transfers electrons to--> Proton (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004940 | Relations-Between-All Archive | Relation: AI transfers protons to Neutron | AI --transfers protons to--> Neutron (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004941 | Relations-Between-All Archive | Relation: AI is measured by Photon | AI --is measured by--> Photon (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004942 | Relations-Between-All Archive | Relation: AI is simulated by Bond | AI --is simulated by--> Bond (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004943 | Relations-Between-All Archive | Relation: AI is recorded in Solution | AI --is recorded in--> Solution (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004944 | Relations-Between-All Archive | Relation: AI is networked to Acid | AI --is networked to--> Acid (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004945 | Relations-Between-All Archive | Relation: Generator contains Master Singularity | Generator --contains--> Master Singularity (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004946 | Relations-Between-All Archive | Relation: Generator is part of Atom | Generator --is part of--> Atom (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004947 | Relations-Between-All Archive | Relation: Generator transforms into Element | Generator --transforms into--> Element (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004948 | Relations-Between-All Archive | Relation: Generator causes Ion | Generator --causes--> Ion (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004949 | Relations-Between-All Archive | Relation: Generator depends on Isotope | Generator --depends on--> Isotope (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004950 | Relations-Between-All Archive | Relation: Generator interacts with Excited state | Generator --interacts with--> Excited state (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004951 | Relations-Between-All Archive | Relation: Generator attracts Molecule | Generator --attracts--> Molecule (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004952 | Relations-Between-All Archive | Relation: Generator repels Compound | Generator --repels--> Compound (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004953 | Relations-Between-All Archive | Relation: Generator balances Reaction | Generator --balances--> Reaction (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004954 | Relations-Between-All Archive | Relation: Generator opposes Force | Generator --opposes--> Force (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004955 | Relations-Between-All Archive | Relation: Generator scales with Energy | Generator --scales with--> Energy (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004956 | Relations-Between-All Archive | Relation: Generator inversely scales with Electron | Generator --inversely scales with--> Electron (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004957 | Relations-Between-All Archive | Relation: Generator transfers energy to Proton | Generator --transfers energy to--> Proton (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004958 | Relations-Between-All Archive | Relation: Generator transfers electrons to Neutron | Generator --transfers electrons to--> Neutron (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004959 | Relations-Between-All Archive | Relation: Generator transfers protons to Photon | Generator --transfers protons to--> Photon (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004960 | Relations-Between-All Archive | Relation: Generator is measured by Bond | Generator --is measured by--> Bond (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004961 | Relations-Between-All Archive | Relation: Generator is simulated by Solution | Generator --is simulated by--> Solution (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004962 | Relations-Between-All Archive | Relation: Generator is recorded in Acid | Generator --is recorded in--> Acid (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004963 | Relations-Between-All Archive | Relation: Generator is networked to Base | Generator --is networked to--> Base (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004964 | Relations-Between-All Archive | Relation: Master Singularity contains Atom | Master Singularity --contains--> Atom (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004965 | Relations-Between-All Archive | Relation: Master Singularity is part of Element | Master Singularity --is part of--> Element (part-whole) | LIVE-EDUCATIONAL
+JAH-CHEM-004966 | Relations-Between-All Archive | Relation: Master Singularity transforms into Ion | Master Singularity --transforms into--> Ion (change) | LIVE-EDUCATIONAL
+JAH-CHEM-004967 | Relations-Between-All Archive | Relation: Master Singularity causes Isotope | Master Singularity --causes--> Isotope (causal) | LIVE-EDUCATIONAL
+JAH-CHEM-004968 | Relations-Between-All Archive | Relation: Master Singularity depends on Excited state | Master Singularity --depends on--> Excited state (dependency) | LIVE-EDUCATIONAL
+JAH-CHEM-004969 | Relations-Between-All Archive | Relation: Master Singularity interacts with Molecule | Master Singularity --interacts with--> Molecule (interaction) | LIVE-EDUCATIONAL
+JAH-CHEM-004970 | Relations-Between-All Archive | Relation: Master Singularity attracts Compound | Master Singularity --attracts--> Compound (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004971 | Relations-Between-All Archive | Relation: Master Singularity repels Reaction | Master Singularity --repels--> Reaction (force relation) | LIVE-EDUCATIONAL
+JAH-CHEM-004972 | Relations-Between-All Archive | Relation: Master Singularity balances Force | Master Singularity --balances--> Force (equilibrium) | LIVE-EDUCATIONAL
+JAH-CHEM-004973 | Relations-Between-All Archive | Relation: Master Singularity opposes Energy | Master Singularity --opposes--> Energy (opposition) | LIVE-EDUCATIONAL
+JAH-CHEM-004974 | Relations-Between-All Archive | Relation: Master Singularity scales with Electron | Master Singularity --scales with--> Electron (proportional) | LIVE-EDUCATIONAL
+JAH-CHEM-004975 | Relations-Between-All Archive | Relation: Master Singularity inversely scales with Proton | Master Singularity --inversely scales with--> Proton (inverse) | LIVE-EDUCATIONAL
+JAH-CHEM-004976 | Relations-Between-All Archive | Relation: Master Singularity transfers energy to Neutron | Master Singularity --transfers energy to--> Neutron (energy transfer) | LIVE-EDUCATIONAL
+JAH-CHEM-004977 | Relations-Between-All Archive | Relation: Master Singularity transfers electrons to Photon | Master Singularity --transfers electrons to--> Photon (redox) | LIVE-EDUCATIONAL
+JAH-CHEM-004978 | Relations-Between-All Archive | Relation: Master Singularity transfers protons to Bond | Master Singularity --transfers protons to--> Bond (acid-base) | LIVE-EDUCATIONAL
+JAH-CHEM-004979 | Relations-Between-All Archive | Relation: Master Singularity is measured by Solution | Master Singularity --is measured by--> Solution (measurement) | LIVE-EDUCATIONAL
+JAH-CHEM-004980 | Relations-Between-All Archive | Relation: Master Singularity is simulated by Acid | Master Singularity --is simulated by--> Acid (simulation) | LIVE-EDUCATIONAL
+JAH-CHEM-004981 | Relations-Between-All Archive | Relation: Master Singularity is recorded in Base | Master Singularity --is recorded in--> Base (archive) | LIVE-EDUCATIONAL
+JAH-CHEM-004982 | Relations-Between-All Archive | Relation: Master Singularity is networked to Salt | Master Singularity --is networked to--> Salt (network) | LIVE-EDUCATIONAL
+JAH-CHEM-004983 | Particles Archive | Particles: Electron | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004984 | Particles Archive | Particles: Proton | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004985 | Particles Archive | Particles: Neutron | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004986 | Particles Archive | Particles: Photon | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004987 | Particles Archive | Particles: Neutrino (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004988 | Particles Archive | Particles: Quark up (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004989 | Particles Archive | Particles: Quark down (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004990 | Particles Archive | Particles: Gluon (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004991 | Particles Archive | Particles: Muon (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004992 | Particles Archive | Particles: Positron (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004993 | Particles Archive | Particles: Alpha particle (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004994 | Particles Archive | Particles: Beta particle (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004995 | Particles Archive | Particles: Gamma ray (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004996 | Particles Archive | Particles: Higgs boson (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004997 | Particles Archive | Particles: Atom nucleus | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004998 | Particles Archive | Particles: Ion | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-004999 | Particles Archive | Particles: Free radical (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005000 | Waves Archive | Waves: Sound wave | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005001 | Waves Archive | Waves: Light wave | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005002 | Waves Archive | Waves: Radio wave | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005003 | Waves Archive | Waves: Microwave | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005004 | Waves Archive | Waves: Infrared | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005005 | Waves Archive | Waves: Ultraviolet | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005006 | Waves Archive | Waves: X-ray (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005007 | Waves Archive | Waves: Gamma wave (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005008 | Waves Archive | Waves: Water wave | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005009 | Waves Archive | Waves: Seismic wave | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005010 | Waves Archive | Waves: Standing wave | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005011 | Waves Archive | Waves: Wave interference | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005012 | Waves Archive | Waves: Diffraction | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005013 | Waves Archive | Waves: Refraction | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005014 | Waves Archive | Waves: Reflection | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005015 | Waves Archive | Waves: Doppler effect | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005016 | Waves Archive | Waves: Resonance | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005017 | Fields Archive | Fields: Gravitational field | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005018 | Fields Archive | Fields: Electric field | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005019 | Fields Archive | Fields: Magnetic field | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005020 | Fields Archive | Fields: Electromagnetic field | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005021 | Fields Archive | Fields: Quantum field (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005022 | Fields Archive | Fields: Scalar field (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005023 | Fields Archive | Fields: Vector field (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005024 | Fields Archive | Fields: Temperature field | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005025 | Fields Archive | Fields: Pressure field | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005026 | Fields Archive | Fields: Velocity field | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005027 | Matter States Archive | Matter States: Solid | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005028 | Matter States Archive | Matter States: Liquid | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005029 | Matter States Archive | Matter States: Gas | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005030 | Matter States Archive | Matter States: Plasma | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005031 | Matter States Archive | Matter States: Bose-Einstein condensate (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005032 | Matter States Archive | Matter States: Fermionic condensate (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005033 | Matter States Archive | Matter States: Supercritical fluid (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005034 | Matter States Archive | Matter States: Liquid crystal | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005035 | Matter States Archive | Matter States: Amorphous solid / glass | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005036 | Matter States Archive | Matter States: Colloid | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005037 | Matter States Archive | Matter States: Suspension | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005038 | Matter States Archive | Matter States: Emulsion | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005039 | Matter States Archive | Matter States: Foam | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005040 | Matter States Archive | Matter States: Gel | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005041 | Materials Archive | Materials: Metal | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005042 | Materials Archive | Materials: Ceramic | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005043 | Materials Archive | Materials: Polymer | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005044 | Materials Archive | Materials: Composite | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005045 | Materials Archive | Materials: Semiconductor (concept/simulator) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005046 | Materials Archive | Materials: Superconductor (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005047 | Materials Archive | Materials: Graphene (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005048 | Materials Archive | Materials: Steel | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005049 | Materials Archive | Materials: Glass | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005050 | Materials Archive | Materials: Concrete | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005051 | Materials Archive | Materials: Wood | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005052 | Materials Archive | Materials: Plastic (class) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005053 | Materials Archive | Materials: Rubber | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005054 | Materials Archive | Materials: Fiber | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005055 | Materials Archive | Materials: Alloy (class) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005056 | Life Biochem Archive | Life Biochem: Cell | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005057 | Life Biochem Archive | Life Biochem: Protein | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005058 | Life Biochem Archive | Life Biochem: Enzyme | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005059 | Life Biochem Archive | Life Biochem: DNA | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005060 | Life Biochem Archive | Life Biochem: RNA | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005061 | Life Biochem Archive | Life Biochem: Lipid | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005062 | Life Biochem Archive | Life Biochem: Carbohydrate | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005063 | Life Biochem Archive | Life Biochem: Amino acid | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005064 | Life Biochem Archive | Life Biochem: Photosynthesis | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005065 | Life Biochem Archive | Life Biochem: Respiration | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005066 | Life Biochem Archive | Life Biochem: Fermentation (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005067 | Life Biochem Archive | Life Biochem: Metabolism | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005068 | Life Biochem Archive | Life Biochem: Homeostasis | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005069 | Life Biochem Archive | Life Biochem: Evolution (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005070 | Life Biochem Archive | Life Biochem: Ecosystem | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005071 | Earth Archive | Earth: Atmosphere | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005072 | Earth Archive | Earth: Hydrosphere | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005073 | Earth Archive | Earth: Lithosphere | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005074 | Earth Archive | Earth: Biosphere | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005075 | Earth Archive | Earth: Water cycle | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005076 | Earth Archive | Earth: Carbon cycle | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005077 | Earth Archive | Earth: Nitrogen cycle | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005078 | Earth Archive | Earth: Rock cycle | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005079 | Earth Archive | Earth: Plate tectonics (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005080 | Earth Archive | Earth: Weather | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005081 | Earth Archive | Earth: Climate | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005082 | Earth Archive | Earth: Ocean | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005083 | Earth Archive | Earth: Soil | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005084 | Earth Archive | Earth: Mineral (class) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005085 | Space Archive | Space: Star | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005086 | Space Archive | Space: Planet | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005087 | Space Archive | Space: Moon | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005088 | Space Archive | Space: Asteroid | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005089 | Space Archive | Space: Comet | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005090 | Space Archive | Space: Galaxy | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005091 | Space Archive | Space: Nebula | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005092 | Space Archive | Space: Black hole (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005093 | Space Archive | Space: Solar system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005094 | Space Archive | Space: Orbit | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005095 | Space Archive | Space: Gravity well (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005096 | Space Archive | Space: Exoplanet (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005097 | Space Archive | Space: Cosmic expansion (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005098 | Mathematics Archive | Mathematics: Number | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005099 | Mathematics Archive | Mathematics: Algebra | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005100 | Mathematics Archive | Mathematics: Geometry | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005101 | Mathematics Archive | Mathematics: Calculus (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005102 | Mathematics Archive | Mathematics: Probability | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005103 | Mathematics Archive | Mathematics: Statistics | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005104 | Mathematics Archive | Mathematics: Logic | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005105 | Mathematics Archive | Mathematics: Set theory | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005106 | Mathematics Archive | Mathematics: Graph theory | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005107 | Mathematics Archive | Mathematics: Topology (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005108 | Mathematics Archive | Mathematics: Equation | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005109 | Mathematics Archive | Mathematics: Function | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005110 | Mathematics Archive | Mathematics: Vector | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005111 | Mathematics Archive | Mathematics: Matrix | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005112 | Mathematics Archive | Mathematics: Infinity (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005113 | Information Archive | Information: Bit | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005114 | Information Archive | Information: Byte | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005115 | Information Archive | Information: Binary | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005116 | Information Archive | Information: Data | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005117 | Information Archive | Information: Database | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005118 | Information Archive | Information: Algorithm | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005119 | Information Archive | Information: Code | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005120 | Information Archive | Information: Signal | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005121 | Information Archive | Information: Noise | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005122 | Information Archive | Information: Entropy information (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005123 | Information Archive | Information: Compression | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005124 | Information Archive | Information: Encryption (concept, defensive) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005125 | Information Archive | Information: Network | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005126 | Information Archive | Information: AI model (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005127 | Measurement Units Archive | Measurement Units: Meter | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005128 | Measurement Units Archive | Measurement Units: Kilogram | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005129 | Measurement Units Archive | Measurement Units: Second | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005130 | Measurement Units Archive | Measurement Units: Ampere | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005131 | Measurement Units Archive | Measurement Units: Kelvin | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005132 | Measurement Units Archive | Measurement Units: Mole | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005133 | Measurement Units Archive | Measurement Units: Candela | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005134 | Measurement Units Archive | Measurement Units: Newton | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005135 | Measurement Units Archive | Measurement Units: Joule | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005136 | Measurement Units Archive | Measurement Units: Watt | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005137 | Measurement Units Archive | Measurement Units: Pascal | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005138 | Measurement Units Archive | Measurement Units: Volt | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005139 | Measurement Units Archive | Measurement Units: Ohm | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005140 | Measurement Units Archive | Measurement Units: Hertz | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005141 | Measurement Units Archive | Measurement Units: Liter | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005142 | Systems Archive | Systems: Feedback loop | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005143 | Systems Archive | Systems: Equilibrium system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005144 | Systems Archive | Systems: Open system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005145 | Systems Archive | Systems: Closed system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005146 | Systems Archive | Systems: Isolated system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005147 | Systems Archive | Systems: Complex system (concept) | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005148 | Systems Archive | Systems: Network system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005149 | Systems Archive | Systems: Control system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005150 | Systems Archive | Systems: Thermodynamic system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005151 | Systems Archive | Systems: Ecosystem system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005152 | Systems Archive | Systems: Master Singularity system | concept / record — see description and sources | LIVE-EDUCATIONAL

@@ -1,0 +1,4 @@
+Relations-Between-All Archive
+Separate relations graph database + website + AI, networked to master
+Records in archive subset: 627
+Master: https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/
