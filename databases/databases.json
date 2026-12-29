@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Signature Chemistry Database",
-  "records": 5152,
-  "databases": 20612,
+  "records": 5182,
+  "databases": 20732,
   "logical_databases_per_record": 4,
   "note": "Logical databases: normal public+Signature pair and 2.0 public+Signature pair per record, plus aggregate. Educational only. Hazardous procedures NOT BUILT.",
   "sources": [
@@ -144284,6 +144284,846 @@
    "form": "2.0-signature",
    "name": "Systems: Master Singularity system",
    "category": "Systems Archive"
+  },
+  {
+   "id": "JAH-CHEM-005153-normal-public",
+   "record": "JAH-CHEM-005153",
+   "form": "normal-public",
+   "name": "Chemistry in cooking (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005153-normal-signature",
+   "record": "JAH-CHEM-005153",
+   "form": "normal-signature",
+   "name": "Chemistry in cooking (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005153-2.0-public",
+   "record": "JAH-CHEM-005153",
+   "form": "2.0-public",
+   "name": "Chemistry in cooking (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005153-2.0-signature",
+   "record": "JAH-CHEM-005153",
+   "form": "2.0-signature",
+   "name": "Chemistry in cooking (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005154-normal-public",
+   "record": "JAH-CHEM-005154",
+   "form": "normal-public",
+   "name": "Chemistry in cleaning (concept, safety)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005154-normal-signature",
+   "record": "JAH-CHEM-005154",
+   "form": "normal-signature",
+   "name": "Chemistry in cleaning (concept, safety)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005154-2.0-public",
+   "record": "JAH-CHEM-005154",
+   "form": "2.0-public",
+   "name": "Chemistry in cleaning (concept, safety)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005154-2.0-signature",
+   "record": "JAH-CHEM-005154",
+   "form": "2.0-signature",
+   "name": "Chemistry in cleaning (concept, safety)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005155-normal-public",
+   "record": "JAH-CHEM-005155",
+   "form": "normal-public",
+   "name": "Water treatment chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005155-normal-signature",
+   "record": "JAH-CHEM-005155",
+   "form": "normal-signature",
+   "name": "Water treatment chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005155-2.0-public",
+   "record": "JAH-CHEM-005155",
+   "form": "2.0-public",
+   "name": "Water treatment chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005155-2.0-signature",
+   "record": "JAH-CHEM-005155",
+   "form": "2.0-signature",
+   "name": "Water treatment chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005156-normal-public",
+   "record": "JAH-CHEM-005156",
+   "form": "normal-public",
+   "name": "Air quality chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005156-normal-signature",
+   "record": "JAH-CHEM-005156",
+   "form": "normal-signature",
+   "name": "Air quality chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005156-2.0-public",
+   "record": "JAH-CHEM-005156",
+   "form": "2.0-public",
+   "name": "Air quality chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005156-2.0-signature",
+   "record": "JAH-CHEM-005156",
+   "form": "2.0-signature",
+   "name": "Air quality chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005157-normal-public",
+   "record": "JAH-CHEM-005157",
+   "form": "normal-public",
+   "name": "Soil chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005157-normal-signature",
+   "record": "JAH-CHEM-005157",
+   "form": "normal-signature",
+   "name": "Soil chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005157-2.0-public",
+   "record": "JAH-CHEM-005157",
+   "form": "2.0-public",
+   "name": "Soil chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005157-2.0-signature",
+   "record": "JAH-CHEM-005157",
+   "form": "2.0-signature",
+   "name": "Soil chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005158-normal-public",
+   "record": "JAH-CHEM-005158",
+   "form": "normal-public",
+   "name": "Astrochemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005158-normal-signature",
+   "record": "JAH-CHEM-005158",
+   "form": "normal-signature",
+   "name": "Astrochemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005158-2.0-public",
+   "record": "JAH-CHEM-005158",
+   "form": "2.0-public",
+   "name": "Astrochemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005158-2.0-signature",
+   "record": "JAH-CHEM-005158",
+   "form": "2.0-signature",
+   "name": "Astrochemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005159-normal-public",
+   "record": "JAH-CHEM-005159",
+   "form": "normal-public",
+   "name": "Geochemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005159-normal-signature",
+   "record": "JAH-CHEM-005159",
+   "form": "normal-signature",
+   "name": "Geochemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005159-2.0-public",
+   "record": "JAH-CHEM-005159",
+   "form": "2.0-public",
+   "name": "Geochemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005159-2.0-signature",
+   "record": "JAH-CHEM-005159",
+   "form": "2.0-signature",
+   "name": "Geochemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005160-normal-public",
+   "record": "JAH-CHEM-005160",
+   "form": "normal-public",
+   "name": "Medicinal chemistry (concept, no synthesis)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005160-normal-signature",
+   "record": "JAH-CHEM-005160",
+   "form": "normal-signature",
+   "name": "Medicinal chemistry (concept, no synthesis)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005160-2.0-public",
+   "record": "JAH-CHEM-005160",
+   "form": "2.0-public",
+   "name": "Medicinal chemistry (concept, no synthesis)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005160-2.0-signature",
+   "record": "JAH-CHEM-005160",
+   "form": "2.0-signature",
+   "name": "Medicinal chemistry (concept, no synthesis)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005161-normal-public",
+   "record": "JAH-CHEM-005161",
+   "form": "normal-public",
+   "name": "Food chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005161-normal-signature",
+   "record": "JAH-CHEM-005161",
+   "form": "normal-signature",
+   "name": "Food chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005161-2.0-public",
+   "record": "JAH-CHEM-005161",
+   "form": "2.0-public",
+   "name": "Food chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005161-2.0-signature",
+   "record": "JAH-CHEM-005161",
+   "form": "2.0-signature",
+   "name": "Food chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005162-normal-public",
+   "record": "JAH-CHEM-005162",
+   "form": "normal-public",
+   "name": "Forensic chemistry (legit concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005162-normal-signature",
+   "record": "JAH-CHEM-005162",
+   "form": "normal-signature",
+   "name": "Forensic chemistry (legit concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005162-2.0-public",
+   "record": "JAH-CHEM-005162",
+   "form": "2.0-public",
+   "name": "Forensic chemistry (legit concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005162-2.0-signature",
+   "record": "JAH-CHEM-005162",
+   "form": "2.0-signature",
+   "name": "Forensic chemistry (legit concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005163-normal-public",
+   "record": "JAH-CHEM-005163",
+   "form": "normal-public",
+   "name": "Green chemistry design",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005163-normal-signature",
+   "record": "JAH-CHEM-005163",
+   "form": "normal-signature",
+   "name": "Green chemistry design",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005163-2.0-public",
+   "record": "JAH-CHEM-005163",
+   "form": "2.0-public",
+   "name": "Green chemistry design",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005163-2.0-signature",
+   "record": "JAH-CHEM-005163",
+   "form": "2.0-signature",
+   "name": "Green chemistry design",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005164-normal-public",
+   "record": "JAH-CHEM-005164",
+   "form": "normal-public",
+   "name": "Circular materials chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005164-normal-signature",
+   "record": "JAH-CHEM-005164",
+   "form": "normal-signature",
+   "name": "Circular materials chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005164-2.0-public",
+   "record": "JAH-CHEM-005164",
+   "form": "2.0-public",
+   "name": "Circular materials chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005164-2.0-signature",
+   "record": "JAH-CHEM-005164",
+   "form": "2.0-signature",
+   "name": "Circular materials chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005165-normal-public",
+   "record": "JAH-CHEM-005165",
+   "form": "normal-public",
+   "name": "Battery chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005165-normal-signature",
+   "record": "JAH-CHEM-005165",
+   "form": "normal-signature",
+   "name": "Battery chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005165-2.0-public",
+   "record": "JAH-CHEM-005165",
+   "form": "2.0-public",
+   "name": "Battery chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005165-2.0-signature",
+   "record": "JAH-CHEM-005165",
+   "form": "2.0-signature",
+   "name": "Battery chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005166-normal-public",
+   "record": "JAH-CHEM-005166",
+   "form": "normal-public",
+   "name": "Solar cell chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005166-normal-signature",
+   "record": "JAH-CHEM-005166",
+   "form": "normal-signature",
+   "name": "Solar cell chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005166-2.0-public",
+   "record": "JAH-CHEM-005166",
+   "form": "2.0-public",
+   "name": "Solar cell chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005166-2.0-signature",
+   "record": "JAH-CHEM-005166",
+   "form": "2.0-signature",
+   "name": "Solar cell chemistry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005167-normal-public",
+   "record": "JAH-CHEM-005167",
+   "form": "normal-public",
+   "name": "Catalysis in industry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005167-normal-signature",
+   "record": "JAH-CHEM-005167",
+   "form": "normal-signature",
+   "name": "Catalysis in industry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005167-2.0-public",
+   "record": "JAH-CHEM-005167",
+   "form": "2.0-public",
+   "name": "Catalysis in industry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005167-2.0-signature",
+   "record": "JAH-CHEM-005167",
+   "form": "2.0-signature",
+   "name": "Catalysis in industry (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005168-normal-public",
+   "record": "JAH-CHEM-005168",
+   "form": "normal-public",
+   "name": "Polymer recycling (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005168-normal-signature",
+   "record": "JAH-CHEM-005168",
+   "form": "normal-signature",
+   "name": "Polymer recycling (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005168-2.0-public",
+   "record": "JAH-CHEM-005168",
+   "form": "2.0-public",
+   "name": "Polymer recycling (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005168-2.0-signature",
+   "record": "JAH-CHEM-005168",
+   "form": "2.0-signature",
+   "name": "Polymer recycling (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005169-normal-public",
+   "record": "JAH-CHEM-005169",
+   "form": "normal-public",
+   "name": "Ocean chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005169-normal-signature",
+   "record": "JAH-CHEM-005169",
+   "form": "normal-signature",
+   "name": "Ocean chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005169-2.0-public",
+   "record": "JAH-CHEM-005169",
+   "form": "2.0-public",
+   "name": "Ocean chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005169-2.0-signature",
+   "record": "JAH-CHEM-005169",
+   "form": "2.0-signature",
+   "name": "Ocean chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005170-normal-public",
+   "record": "JAH-CHEM-005170",
+   "form": "normal-public",
+   "name": "Atmospheric chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005170-normal-signature",
+   "record": "JAH-CHEM-005170",
+   "form": "normal-signature",
+   "name": "Atmospheric chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005170-2.0-public",
+   "record": "JAH-CHEM-005170",
+   "form": "2.0-public",
+   "name": "Atmospheric chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005170-2.0-signature",
+   "record": "JAH-CHEM-005170",
+   "form": "2.0-signature",
+   "name": "Atmospheric chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005171-normal-public",
+   "record": "JAH-CHEM-005171",
+   "form": "normal-public",
+   "name": "Climate chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005171-normal-signature",
+   "record": "JAH-CHEM-005171",
+   "form": "normal-signature",
+   "name": "Climate chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005171-2.0-public",
+   "record": "JAH-CHEM-005171",
+   "form": "2.0-public",
+   "name": "Climate chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005171-2.0-signature",
+   "record": "JAH-CHEM-005171",
+   "form": "2.0-signature",
+   "name": "Climate chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005172-normal-public",
+   "record": "JAH-CHEM-005172",
+   "form": "normal-public",
+   "name": "History: periodic table development",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005172-normal-signature",
+   "record": "JAH-CHEM-005172",
+   "form": "normal-signature",
+   "name": "History: periodic table development",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005172-2.0-public",
+   "record": "JAH-CHEM-005172",
+   "form": "2.0-public",
+   "name": "History: periodic table development",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005172-2.0-signature",
+   "record": "JAH-CHEM-005172",
+   "form": "2.0-signature",
+   "name": "History: periodic table development",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005173-normal-public",
+   "record": "JAH-CHEM-005173",
+   "form": "normal-public",
+   "name": "History: atomic models",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005173-normal-signature",
+   "record": "JAH-CHEM-005173",
+   "form": "normal-signature",
+   "name": "History: atomic models",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005173-2.0-public",
+   "record": "JAH-CHEM-005173",
+   "form": "2.0-public",
+   "name": "History: atomic models",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005173-2.0-signature",
+   "record": "JAH-CHEM-005173",
+   "form": "2.0-signature",
+   "name": "History: atomic models",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005174-normal-public",
+   "record": "JAH-CHEM-005174",
+   "form": "normal-public",
+   "name": "Careers in chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005174-normal-signature",
+   "record": "JAH-CHEM-005174",
+   "form": "normal-signature",
+   "name": "Careers in chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005174-2.0-public",
+   "record": "JAH-CHEM-005174",
+   "form": "2.0-public",
+   "name": "Careers in chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005174-2.0-signature",
+   "record": "JAH-CHEM-005174",
+   "form": "2.0-signature",
+   "name": "Careers in chemistry",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005175-normal-public",
+   "record": "JAH-CHEM-005175",
+   "form": "normal-public",
+   "name": "Lab safety culture",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005175-normal-signature",
+   "record": "JAH-CHEM-005175",
+   "form": "normal-signature",
+   "name": "Lab safety culture",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005175-2.0-public",
+   "record": "JAH-CHEM-005175",
+   "form": "2.0-public",
+   "name": "Lab safety culture",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005175-2.0-signature",
+   "record": "JAH-CHEM-005175",
+   "form": "2.0-signature",
+   "name": "Lab safety culture",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005176-normal-public",
+   "record": "JAH-CHEM-005176",
+   "form": "normal-public",
+   "name": "SDS reading skill",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005176-normal-signature",
+   "record": "JAH-CHEM-005176",
+   "form": "normal-signature",
+   "name": "SDS reading skill",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005176-2.0-public",
+   "record": "JAH-CHEM-005176",
+   "form": "2.0-public",
+   "name": "SDS reading skill",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005176-2.0-signature",
+   "record": "JAH-CHEM-005176",
+   "form": "2.0-signature",
+   "name": "SDS reading skill",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005177-normal-public",
+   "record": "JAH-CHEM-005177",
+   "form": "normal-public",
+   "name": "Glassware recognition (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005177-normal-signature",
+   "record": "JAH-CHEM-005177",
+   "form": "normal-signature",
+   "name": "Glassware recognition (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005177-2.0-public",
+   "record": "JAH-CHEM-005177",
+   "form": "2.0-public",
+   "name": "Glassware recognition (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005177-2.0-signature",
+   "record": "JAH-CHEM-005177",
+   "form": "2.0-signature",
+   "name": "Glassware recognition (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005178-normal-public",
+   "record": "JAH-CHEM-005178",
+   "form": "normal-public",
+   "name": "Titration concept skill",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005178-normal-signature",
+   "record": "JAH-CHEM-005178",
+   "form": "normal-signature",
+   "name": "Titration concept skill",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005178-2.0-public",
+   "record": "JAH-CHEM-005178",
+   "form": "2.0-public",
+   "name": "Titration concept skill",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005178-2.0-signature",
+   "record": "JAH-CHEM-005178",
+   "form": "2.0-signature",
+   "name": "Titration concept skill",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005179-normal-public",
+   "record": "JAH-CHEM-005179",
+   "form": "normal-public",
+   "name": "Spectroscopy in astronomy",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005179-normal-signature",
+   "record": "JAH-CHEM-005179",
+   "form": "normal-signature",
+   "name": "Spectroscopy in astronomy",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005179-2.0-public",
+   "record": "JAH-CHEM-005179",
+   "form": "2.0-public",
+   "name": "Spectroscopy in astronomy",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005179-2.0-signature",
+   "record": "JAH-CHEM-005179",
+   "form": "2.0-signature",
+   "name": "Spectroscopy in astronomy",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005180-normal-public",
+   "record": "JAH-CHEM-005180",
+   "form": "normal-public",
+   "name": "Isotopes in dating (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005180-normal-signature",
+   "record": "JAH-CHEM-005180",
+   "form": "normal-signature",
+   "name": "Isotopes in dating (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005180-2.0-public",
+   "record": "JAH-CHEM-005180",
+   "form": "2.0-public",
+   "name": "Isotopes in dating (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005180-2.0-signature",
+   "record": "JAH-CHEM-005180",
+   "form": "2.0-signature",
+   "name": "Isotopes in dating (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005181-normal-public",
+   "record": "JAH-CHEM-005181",
+   "form": "normal-public",
+   "name": "Radiation safety awareness",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005181-normal-signature",
+   "record": "JAH-CHEM-005181",
+   "form": "normal-signature",
+   "name": "Radiation safety awareness",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005181-2.0-public",
+   "record": "JAH-CHEM-005181",
+   "form": "2.0-public",
+   "name": "Radiation safety awareness",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005181-2.0-signature",
+   "record": "JAH-CHEM-005181",
+   "form": "2.0-signature",
+   "name": "Radiation safety awareness",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005182-normal-public",
+   "record": "JAH-CHEM-005182",
+   "form": "normal-public",
+   "name": "Chemical labeling GHS pictograms (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005182-normal-signature",
+   "record": "JAH-CHEM-005182",
+   "form": "normal-signature",
+   "name": "Chemical labeling GHS pictograms (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005182-2.0-public",
+   "record": "JAH-CHEM-005182",
+   "form": "2.0-public",
+   "name": "Chemical labeling GHS pictograms (concept)",
+   "category": "Inspired Additions"
+  },
+  {
+   "id": "JAH-CHEM-005182-2.0-signature",
+   "record": "JAH-CHEM-005182",
+   "form": "2.0-signature",
+   "name": "Chemical labeling GHS pictograms (concept)",
+   "category": "Inspired Additions"
   }
  ]
 }

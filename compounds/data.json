@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Signature Chemistry Database",
-  "records": 5152,
-  "databases": 20612,
+  "records": 5182,
+  "databases": 20732,
   "logical_databases_per_record": 4,
   "note": "Logical databases: normal public+Signature pair and 2.0 public+Signature pair per record, plus aggregate. Educational only. Hazardous procedures NOT BUILT.",
   "sources": [

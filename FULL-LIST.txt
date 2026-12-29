@@ -1,6 +1,6 @@
 SIGNATURE CHEMISTRY DATABASE — FULL LIST
 By Anonymous of Peace — free to use
-Records: 5152  Logical databases: 20612
+Records: 5182  Logical databases: 20732
 Educational only. Hazardous procedures NOT BUILT (name/class/hazard only).
 
 JAH-CHEM-000001 | Synthesis | Formation of water | 2H2 + O2 -> 2H2O | LIVE-EDUCATIONAL
@@ -5155,3 +5155,33 @@ JAH-CHEM-005149 | Systems Archive | Systems: Control system | concept / record �
 JAH-CHEM-005150 | Systems Archive | Systems: Thermodynamic system | concept / record — see description and sources | LIVE-EDUCATIONAL
 JAH-CHEM-005151 | Systems Archive | Systems: Ecosystem system | concept / record — see description and sources | LIVE-EDUCATIONAL
 JAH-CHEM-005152 | Systems Archive | Systems: Master Singularity system | concept / record — see description and sources | LIVE-EDUCATIONAL
+JAH-CHEM-005153 | Inspired Additions | Chemistry in cooking (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005154 | Inspired Additions | Chemistry in cleaning (concept, safety) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005155 | Inspired Additions | Water treatment chemistry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005156 | Inspired Additions | Air quality chemistry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005157 | Inspired Additions | Soil chemistry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005158 | Inspired Additions | Astrochemistry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005159 | Inspired Additions | Geochemistry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005160 | Inspired Additions | Medicinal chemistry (concept, no synthesis) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005161 | Inspired Additions | Food chemistry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005162 | Inspired Additions | Forensic chemistry (legit concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005163 | Inspired Additions | Green chemistry design | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005164 | Inspired Additions | Circular materials chemistry | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005165 | Inspired Additions | Battery chemistry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005166 | Inspired Additions | Solar cell chemistry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005167 | Inspired Additions | Catalysis in industry (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005168 | Inspired Additions | Polymer recycling (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005169 | Inspired Additions | Ocean chemistry | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005170 | Inspired Additions | Atmospheric chemistry | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005171 | Inspired Additions | Climate chemistry | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005172 | Inspired Additions | History: periodic table development | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005173 | Inspired Additions | History: atomic models | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005174 | Inspired Additions | Careers in chemistry | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005175 | Inspired Additions | Lab safety culture | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005176 | Inspired Additions | SDS reading skill | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005177 | Inspired Additions | Glassware recognition (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005178 | Inspired Additions | Titration concept skill | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005179 | Inspired Additions | Spectroscopy in astronomy | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005180 | Inspired Additions | Isotopes in dating (concept) | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005181 | Inspired Additions | Radiation safety awareness | concept record | LIVE-EDUCATIONAL
+JAH-CHEM-005182 | Inspired Additions | Chemical labeling GHS pictograms (concept) | concept record | LIVE-EDUCATIONAL
